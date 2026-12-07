@@ -1,0 +1,350 @@
+{
+  "status": "passed",
+  "total": 26,
+  "passed": 26,
+  "results": [
+    {
+      "test_id": "LC02-E2E-1",
+      "kind": "synthetic_end_to_end",
+      "expected": "demonstrated_in_simulation",
+      "actual": "demonstrated_in_simulation",
+      "passed": true,
+      "detail": "Capture -> assessment -> accepted test mapping -> frozen manifest -> mock receipt/independent decision -> zero workforce actuals and authorizations.",
+      "learner_count": 1,
+      "attempt_count": 1,
+      "synthetic_independent_decisions": 1,
+      "workforce_actuals": {
+        "unique_actual_participants": 0,
+        "demonstrated_learners": 0,
+        "independently_credentialed_learners": 0,
+        "placed_learners": 0,
+        "employer_authorized_learners": 0
+      }
+    },
+    {
+      "test_id": "LC02-E2E-2",
+      "kind": "synthetic_end_to_end",
+      "expected": "remediation_required",
+      "actual": "remediation_required",
+      "passed": true,
+      "detail": "Critical failure overrides strong scores; packet remains draft.",
+      "learner_count": 1,
+      "attempt_count": 1,
+      "synthetic_independent_decisions": 0,
+      "workforce_actuals": {
+        "unique_actual_participants": 0,
+        "demonstrated_learners": 0,
+        "independently_credentialed_learners": 0,
+        "placed_learners": 0,
+        "employer_authorized_learners": 0
+      }
+    },
+    {
+      "test_id": "LC02-E2E-3",
+      "kind": "synthetic_end_to_end",
+      "expected": "incomplete",
+      "actual": "incomplete",
+      "passed": true,
+      "detail": "Missing observation is incomplete; no fabricated score.",
+      "learner_count": 1,
+      "attempt_count": 1,
+      "synthetic_independent_decisions": 0,
+      "workforce_actuals": {
+        "unique_actual_participants": 0,
+        "demonstrated_learners": 0,
+        "independently_credentialed_learners": 0,
+        "placed_learners": 0,
+        "employer_authorized_learners": 0
+      }
+    },
+    {
+      "test_id": "LC02-E2E-4",
+      "kind": "synthetic_end_to_end",
+      "expected": "demonstrated_in_simulation",
+      "actual": "demonstrated_in_simulation",
+      "passed": true,
+      "detail": "Both attempts retained; one learner; no double counting.",
+      "learner_count": 1,
+      "attempt_count": 2,
+      "synthetic_independent_decisions": 1,
+      "workforce_actuals": {
+        "unique_actual_participants": 0,
+        "demonstrated_learners": 0,
+        "independently_credentialed_learners": 0,
+        "placed_learners": 0,
+        "employer_authorized_learners": 0
+      }
+    },
+    {
+      "test_id": "LC02-E2E-5",
+      "kind": "synthetic_end_to_end",
+      "expected": "demonstrated_in_simulation",
+      "actual": "demonstrated_in_simulation",
+      "passed": true,
+      "detail": "Approval blocked: Missing edition/signatory",
+      "learner_count": 1,
+      "attempt_count": 1,
+      "synthetic_independent_decisions": 0,
+      "workforce_actuals": {
+        "unique_actual_participants": 0,
+        "demonstrated_learners": 0,
+        "independently_credentialed_learners": 0,
+        "placed_learners": 0,
+        "employer_authorized_learners": 0
+      }
+    },
+    {
+      "test_id": "LC02-E2E-6",
+      "kind": "synthetic_end_to_end",
+      "expected": "demonstrated_in_simulation",
+      "actual": "demonstrated_in_simulation",
+      "passed": true,
+      "detail": "No independent issuance; provider completion (NA02) cannot become independent credential; no authorized workforce count.",
+      "learner_count": 1,
+      "attempt_count": 1,
+      "synthetic_independent_decisions": 0,
+      "workforce_actuals": {
+        "unique_actual_participants": 0,
+        "demonstrated_learners": 0,
+        "independently_credentialed_learners": 0,
+        "placed_learners": 0,
+        "employer_authorized_learners": 0
+      }
+    },
+    {
+      "test_id": "NA02-E2E-1",
+      "kind": "synthetic_end_to_end",
+      "expected": "demonstrated_in_simulation",
+      "actual": "demonstrated_in_simulation",
+      "passed": true,
+      "detail": "Capture -> assessment -> accepted test mapping -> frozen manifest -> mock receipt/independent decision -> zero workforce actuals and authorizations.",
+      "learner_count": 1,
+      "attempt_count": 1,
+      "synthetic_independent_decisions": 1,
+      "workforce_actuals": {
+        "unique_actual_participants": 0,
+        "demonstrated_learners": 0,
+        "independently_credentialed_learners": 0,
+        "placed_learners": 0,
+        "employer_authorized_learners": 0
+      }
+    },
+    {
+      "test_id": "NA02-E2E-2",
+      "kind": "synthetic_end_to_end",
+      "expected": "remediation_required",
+      "actual": "remediation_required",
+      "passed": true,
+      "detail": "Critical failure overrides strong scores; packet remains draft.",
+      "learner_count": 1,
+      "attempt_count": 1,
+      "synthetic_independent_decisions": 0,
+      "workforce_actuals": {
+        "unique_actual_participants": 0,
+        "demonstrated_learners": 0,
+        "independently_credentialed_learners": 0,
+        "placed_learners": 0,
+        "employer_authorized_learners": 0
+      }
+    },
+    {
+      "test_id": "NA02-E2E-3",
+      "kind": "synthetic_end_to_end",
+      "expected": "incomplete",
+      "actual": "incomplete",
+      "passed": true,
+      "detail": "Missing observation is incomplete; no fabricated score.",
+      "learner_count": 1,
+      "attempt_count": 1,
+      "synthetic_independent_decisions": 0,
+      "workforce_actuals": {
+        "unique_actual_participants": 0,
+        "demonstrated_learners": 0,
+        "independently_credentialed_learners": 0,
+        "placed_learners": 0,
+        "employer_authorized_learners": 0
+      }
+    },
+    {
+      "test_id": "NA02-E2E-4",
+      "kind": "synthetic_end_to_end",
+      "expected": "demonstrated_in_simulation",
+      "actual": "demonstrated_in_simulation",
+      "passed": true,
+      "detail": "Both attempts retained; one learner; no double counting.",
+      "learner_count": 1,
+      "attempt_count": 2,
+      "synthetic_independent_decisions": 1,
+      "workforce_actuals": {
+        "unique_actual_participants": 0,
+        "demonstrated_learners": 0,
+        "independently_credentialed_learners": 0,
+        "placed_learners": 0,
+        "employer_authorized_learners": 0
+      }
+    },
+    {
+      "test_id": "NA02-E2E-5",
+      "kind": "synthetic_end_to_end",
+      "expected": "demonstrated_in_simulation",
+      "actual": "demonstrated_in_simulation",
+      "passed": true,
+      "detail": "Approval blocked: Missing edition/signatory",
+      "learner_count": 1,
+      "attempt_count": 1,
+      "synthetic_independent_decisions": 0,
+      "workforce_actuals": {
+        "unique_actual_participants": 0,
+        "demonstrated_learners": 0,
+        "independently_credentialed_learners": 0,
+        "placed_learners": 0,
+        "employer_authorized_learners": 0
+      }
+    },
+    {
+      "test_id": "NA02-E2E-6",
+      "kind": "synthetic_end_to_end",
+      "expected": "demonstrated_in_simulation",
+      "actual": "demonstrated_in_simulation",
+      "passed": true,
+      "detail": "No independent issuance; provider completion (NA02) cannot become independent credential; no authorized workforce count.",
+      "learner_count": 1,
+      "attempt_count": 1,
+      "synthetic_independent_decisions": 0,
+      "workforce_actuals": {
+        "unique_actual_participants": 0,
+        "demonstrated_learners": 0,
+        "independently_credentialed_learners": 0,
+        "placed_learners": 0,
+        "employer_authorized_learners": 0
+      }
+    },
+    {
+      "test_id": "DUPLICATE-ID",
+      "kind": "integrity_negative",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "detail": "Duplicate IDs: learners"
+    },
+    {
+      "test_id": "ORPHAN-EVIDENCE",
+      "kind": "integrity_negative",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "detail": "Unknown rating evidence"
+    },
+    {
+      "test_id": "CHANGED-HASH",
+      "kind": "integrity_negative",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "detail": "Artifact hash mismatch"
+    },
+    {
+      "test_id": "WRONG-PROGRAM",
+      "kind": "integrity_negative",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "detail": "Wrong program/learner evidence"
+    },
+    {
+      "test_id": "NO-INDEPENDENT-ASSESSOR",
+      "kind": "integrity_negative",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "detail": "No independent assessor"
+    },
+    {
+      "test_id": "CONFLICTED-ASSESSOR",
+      "kind": "integrity_negative",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "detail": "Unapproved/conflicted assessor"
+    },
+    {
+      "test_id": "MISSING-SCENARIO",
+      "kind": "integrity_negative",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "detail": "Missing scenario coverage"
+    },
+    {
+      "test_id": "UNREVIEWED-MAPPING",
+      "kind": "integrity_negative",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "detail": "Unreviewed requirement mapping"
+    },
+    {
+      "test_id": "MANIFEST-AMENDED",
+      "kind": "integrity_negative",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "detail": "Missing scenario artifact type"
+    },
+    {
+      "test_id": "SYNTHETIC-AS-ACTUAL",
+      "kind": "integrity_negative",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "detail": "Synthetic actual submission"
+    },
+    {
+      "test_id": "UNSUPPORTED-PORTABILITY",
+      "kind": "integrity_negative",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "detail": "Unsupported portability claim: baseline contains no receiving-body evidence contract"
+    },
+    {
+      "test_id": "PROVIDER-AS-INDEPENDENT",
+      "kind": "integrity_negative",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "detail": "Provider not independent issuer"
+    },
+    {
+      "test_id": "UNKNOWN-COHORT-INPUTS",
+      "kind": "boundary",
+      "expected": "null forecast",
+      "actual": "null forecast",
+      "passed": true,
+      "detail": "Unknowns do not become zero or fabricated workforce supply."
+    },
+    {
+      "test_id": "REPORT-DEDUP-ATTEMPTS",
+      "kind": "synthetic_reporting_fixture",
+      "expected": "one test person across two attempts",
+      "actual": "one test person across two attempts",
+      "passed": true,
+      "detail": "Artificial actual-origin tags used only in memory to exercise report branch; no such learner data exported."
+    }
+  ],
+  "limits": [
+    "Synthetic fixtures exercise software rules, not human competence or credential acceptance.",
+    "No actual students, assessors, employers, submissions or external decisions.",
+    "No production storage, signature verification, identity service, access enforcement or live authority integration."
+  ],
+  "artifact_checks": {
+    "workbook_reopened": true,
+    "worksheet_count": 37,
+    "formula_count": 43,
+    "excel_formulas_recalculated": false,
+    "delivered_validator_cli": "passed",
+    "delivered_test_runner_cli": "26/26 passed",
+    "real_student_pilot": "not_performed",
+    "external_acceptance": "not_obtained"
+  }
+}

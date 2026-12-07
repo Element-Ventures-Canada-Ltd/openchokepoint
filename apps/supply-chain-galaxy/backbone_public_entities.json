@@ -1,0 +1,3970 @@
+{
+ "meta": {
+  "source": "Element Ventures registry, public-source records only",
+  "selection": "organisations with a public https evidence link; public-tier fields only",
+  "exported": "2026-12-06",
+  "note": "Presence in this list says nothing about any supply relationship, ownership or control."
+ },
+ "entities": [
+  {
+   "id": "RG-0008",
+   "name": "Burloak Technologies Inc",
+   "grade": "confirmed",
+   "tier": "",
+   "as_of": "2026-11-16",
+   "source": "https://www.i3dmfg.com/i3d-news-press/i3d-acquires-burloak-technologies/",
+   "jurisdiction": null,
+   "ultimate_parent": "BTX Precision"
+  },
+  {
+   "id": "RG-0133",
+   "name": "Tekna (Tekna Holding ASA)",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-02-13",
+   "source": "https://arendalsfossekompani.no/en/news/fourth-quarter-financial-results-focusing-and-de-risking-the-portfolio",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "RG-0138",
+   "name": "MDA Space (AURORA)",
+   "grade": "confirmed",
+   "tier": "P",
+   "as_of": "2026-08-04",
+   "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1857047",
+   "jurisdiction": "CA",
+   "ultimate_parent": null
+  },
+  {
+   "id": "RG-0145",
+   "name": "5N Plus (incl. AZUR SPACE)",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-02-03",
+   "source": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=10606901",
+   "jurisdiction": "CA",
+   "ultimate_parent": null
+  },
+  {
+   "id": "RG-0153",
+   "name": "SatixFy (MDA Space)",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2025-07-02",
+   "source": "https://www.sec.gov/Archives/edgar/data/1915403/000117891325002282/zk2533402.htm",
+   "jurisdiction": "CA",
+   "ultimate_parent": null
+  },
+  {
+   "id": "RG-0162",
+   "name": "Lockheed Martin Canada Inc.",
+   "grade": "confirmed",
+   "tier": "",
+   "as_of": "2026-11-16",
+   "source": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpSrch.html",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "RG-0163",
+   "name": "NextStar Energy Inc.",
+   "grade": "confirmed",
+   "tier": "",
+   "as_of": "2026-11-16",
+   "source": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpSrch.html",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "RG-0164",
+   "name": "Volta Energy Solutions Canada Inc.",
+   "grade": "confirmed",
+   "tier": "",
+   "as_of": "2026-11-16",
+   "source": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpSrch.html",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "RG-0165",
+   "name": "WOLF Advanced Technology Canada Inc.",
+   "grade": "confirmed",
+   "tier": "",
+   "as_of": "2026-11-16",
+   "source": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpSrch.html",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "RG-0166",
+   "name": "Thius Canada Inc.",
+   "grade": "confirmed",
+   "tier": "",
+   "as_of": "2026-11-16",
+   "source": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpSrch.html",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "RG-0167",
+   "name": "QEYnet Inc.",
+   "grade": "confirmed",
+   "tier": "",
+   "as_of": "2026-11-16",
+   "source": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpSrch.html",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "RG-0168",
+   "name": "Obruta Space Solutions Corp.",
+   "grade": "confirmed",
+   "tier": "",
+   "as_of": "2026-11-16",
+   "source": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpSrch.html",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "RG-0169",
+   "name": "MPB Communications Inc.",
+   "grade": "confirmed",
+   "tier": "",
+   "as_of": "2026-11-16",
+   "source": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpSrch.html",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "RG-0170",
+   "name": "I3D Canada Inc.",
+   "grade": "confirmed",
+   "tier": "",
+   "as_of": "2026-11-16",
+   "source": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpSrch.html",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "RG-0171",
+   "name": "General Dynamics OTS Canada",
+   "grade": "reported",
+   "tier": "",
+   "as_of": "2026-11-16",
+   "source": "https://open.canada.ca/data/en/dataset/432527ab-7aac-45b5-81d6-7597107a7013",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "RG-0172",
+   "name": "Quaternion Aerospace Inc.",
+   "grade": "confirmed",
+   "tier": "",
+   "as_of": "2026-11-17",
+   "source": "https://orgbook.gov.bc.ca/api/v4/search/topic?q=BC0761795",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "RG-0173",
+   "name": "Tesera Systems Inc.",
+   "grade": "confirmed",
+   "tier": "",
+   "as_of": "2026-11-17",
+   "source": "https://orgbook.gov.bc.ca/api/v4/search/topic?q=BC0556574",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "RG-0174",
+   "name": "Telesat (Lightspeed)",
+   "grade": "confirmed",
+   "tier": "P",
+   "as_of": "2024-09-24",
+   "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1845840",
+   "jurisdiction": "CA",
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0001",
+   "name": "MODY LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912ES22P0010_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0002",
+   "name": "COFFMAN ELECTRICAL EQUIPMENT CO.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N6470915F0090_9700_GS07F6044P_4730",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0003",
+   "name": "FIRSTCHOICE GROUP AMERICA LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912MM19P5005_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0004",
+   "name": "DYNETICS, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q25C0003_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0005",
+   "name": "BENHAM-STANLEY, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W9123824F0012_9700_W9123823D0002_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0006",
+   "name": "NAMMO DEFENSE SYSTEMS INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA821421C0004_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0007",
+   "name": "CUMMINS POWER GENERATION INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_12405B21P0447_12H2_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0008",
+   "name": "TURBO MACHINED PRODUCTS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC19P1918_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0009",
+   "name": "AANTILIA LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_140D0423P0332_1406_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0010",
+   "name": "VELIZ COMPANY LLC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_47PH0423F0066_4740_47PH0820D0004_4740",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0011",
+   "name": "VCLOUD GOV INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W911S226PA285_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0012",
+   "name": "ELASTEC INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912HZ23PV069_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0013",
+   "name": "NEW CYCLE ENGINEERING LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930019P1009_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0014",
+   "name": "POLAR KING INTERNATIONAL, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_12444323F0089_12C2_GS07F003GA_4732",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0015",
+   "name": "FEDERAL CONTRACTS LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_HSBP1009P26830_7014_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0016",
+   "name": "FLEXICON CORPORATION",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W519TC23P2491_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0017",
+   "name": "ENTERPRISE ELECTRICAL SERVICES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_89233121FNA400350_8900_DENA0003609_8900",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0018",
+   "name": "QUADRUS CORPORATION",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC24PB419_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0019",
+   "name": "INTER-CITY MANUFACTURING, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N6227118FQE09_9700_N0024416D0013_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0020",
+   "name": "MIDWEST MODEL SUPPLY CO INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA330020F0078_9700_FA330016D0003_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0021",
+   "name": "AMERICAN PACIFIC CORPORATION",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N0017426F1029_9700_N0017424D0001_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0022",
+   "name": "MOTOPAC CORP",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912C325PA016_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0023",
+   "name": "BRINKMAN PRODUCTS, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A617PF785_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0024",
+   "name": "NOBLE SUPPLY & LOGISTICS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_SPE8E323F6865_9700_SPE8E323D0002_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0025",
+   "name": "LIGHTING TECHNOLOGY, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W50S8620P0009_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0026",
+   "name": "THOMSON INSTRUMENT COMPANY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_12405B24P0262_12H2_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0027",
+   "name": "ATLANTIC DIVING SUPPLY, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_SPE8EL25F13HZ_9700_SPE8EJ21D0020_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0028",
+   "name": "WESTEX GROUP, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912P525PA028_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0029",
+   "name": "TAVA PRODUCTS LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_15DDHQ21F00000506_1524_15DDHQ18A00000023_1524",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0030",
+   "name": "TECH NEXUSES, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W9127N26PA080_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0031",
+   "name": "REM CHEMICALS, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA864922P0396_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0032",
+   "name": "EDEN VALLEY PUMPS LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W911WN26PA009_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0033",
+   "name": "AMERICAN GOVERNOR COMPANY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912P518P0071_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0034",
+   "name": "COMMERCIAL MACHINE, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_0007_9700_N0017414A0031_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0035",
+   "name": "RUTA SUPPLIES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV22F0263_9700_W56HZV22D0042_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0036",
+   "name": "MOUNTAIN AEROSPACE RESEARCH SOLUTIONS, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA864923P0776_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0037",
+   "name": "TRIPLE ALLIANCE ENTERPRISES, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_68HE0B20P0143_6800_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0038",
+   "name": "XYLEM DEWATERING SOLUTIONS, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912EK24P0093_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0039",
+   "name": "COGENT, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912P919P0080_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0040",
+   "name": "EL DORADO ENGINEERING, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W22G1F22P0014_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0041",
+   "name": "BORNQUIST INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W519TC25P2285_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0042",
+   "name": "GAS GENERATOR SOLUTIONS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N0017324P5204_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0043",
+   "name": "CAPRICE ELECTRONICS, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N6945021M00J5_9700_GS21F0083Y_4732",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0044",
+   "name": "POLYMERSHAPES LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N0017421P0093_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0045",
+   "name": "TRIANGLE PUMP & EQUIPMENT, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912EF22P5006_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0046",
+   "name": "VASTGLOBE LOGISTICS LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W9127N26PA063_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0047",
+   "name": "TETRA RESEARCH CORPORATION",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX17CS03C_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0048",
+   "name": "SYSTIMA TECHNOLOGIES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX16CC27P_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0049",
+   "name": "MB&A LOGISTICS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W44W9M18P0015_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0050",
+   "name": "PHINYX TECHNOLOGIES, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC26C0060_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0051",
+   "name": "CLORDISYS SOLUTIONS INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_AG3JL0P170061_12H2_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0052",
+   "name": "MAGNA-POWER ELECTRONICS INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC20P1615_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0053",
+   "name": "MORGAN INGLAND LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W9127N26PA039_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0054",
+   "name": "REDONDO OPTICS, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC18P1906_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0055",
+   "name": "ASRC FEDERAL FACILITIES LOGISTICS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_SPE8E326FB3VZ_9700_SPE8E325D0022_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0056",
+   "name": "SUNSET CAR RENTAL",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W56KGZ23P1025_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0057",
+   "name": "INTELLIGENT FIBER OPTIC SYSTEMS CORPORATION",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC23PB450_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0058",
+   "name": "A & J VACUUM SERVICES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC23PB075_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0059",
+   "name": "M B INDUSTRIAL SUPPLY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W44W9M18P0251_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0060",
+   "name": "HERMES TECHNICAL INTERNATIONAL, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A622PR921_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0061",
+   "name": "ASTRA SPACE OPERATIONS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX16CP70P_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0062",
+   "name": "DUKE UNIVERSITY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC23PA147_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0063",
+   "name": "TAZA SUPPLIES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W911S225PA137_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0064",
+   "name": "LOURDES INDUSTRIES, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q17P0109_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0065",
+   "name": "DAKOTA AIR PARTS INTL., INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV23FJ148_9700_W56HZV21AJ010_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0066",
+   "name": "KAUFMAN COMPANY, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_47QSHA23P04JD_4732_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0067",
+   "name": "FAIRBANKS SCALES INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W911QY23P0060_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0068",
+   "name": "STRYKER SUSTAINABILITY SOLUTIONS, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N0018320P0108_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0069",
+   "name": "FERGUSON ENTERPRISES LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_INP17PX00225_1443_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0070",
+   "name": "IJC CORP",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_140P4318C0035_1443_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0071",
+   "name": "ORBITAL RESEARCH INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV22C0073_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0072",
+   "name": "WALDEN CONSULTING, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC23PC473_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0073",
+   "name": "BRENNER-FIEDLER & ASSOCIATES, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_EP177000039_6800_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0074",
+   "name": "SHAPEFIDELITY, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC18P2827_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0075",
+   "name": "AQUA SOLUTIONS, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_1333MH25F0001_1330_47QSMS25D0084_4732",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0076",
+   "name": "ULTRAMET",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX17CP73P_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0077",
+   "name": "SCIENTIFIC INSTRUMENT SERVICES, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA461018P0008_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0078",
+   "name": "STELL SIA SALAS O'BRIEN LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80GRC026F0008_8000_80GRC025D0012_8000",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0079",
+   "name": "BREHOB CORP",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_36C24925P0267_3600_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0080",
+   "name": "RED ORANGE NORTH AMERICA INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W911S219P2268_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0081",
+   "name": "FIREHAWK AEROSPACE INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930024C6022_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0082",
+   "name": "SERVICE PUMP & SUPPLY CO INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912P520P0003_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0083",
+   "name": "CONCEPTS NREC, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930018P1004_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0084",
+   "name": "POWER EQUIPMENT DIRECT INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_AG349BP170052_12H2_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0085",
+   "name": "AGILENT TECHNOLOGIES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_1232SA25F0240_12H2_GS07F0564X_4732",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0086",
+   "name": "GHKN ENGINEERING, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930022C6004_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0087",
+   "name": "THE UNIVERSITY OF SOUTHERN MISSISSIPPI",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNS17AA26T_8000_NNS14AA17B_8000",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0088",
+   "name": "CUMMINS POWER SYSTEMS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_DOCSB134111SE0503_1341_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0089",
+   "name": "SHELDON MANUFACTURING, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC26P0036_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0090",
+   "name": "KESELOWSKI ADVANCED MANUFACTURING LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC26P1154_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0091",
+   "name": "BUILDING ASSOCIATES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N4008521F5128_9700_N4008518D8734_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0092",
+   "name": "SUNBELT RENTALS, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912EK20P0082_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0093",
+   "name": "OMJ CONSULTANT LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N4008525F0019_9700_N4008522G2502_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0094",
+   "name": "BPH PUMP AND EQUIPMENT INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W52P1J18P3125_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0095",
+   "name": "PRO CAM SERVICES LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC26P0238_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0096",
+   "name": "VACUUM ONE INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC18P0376_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0097",
+   "name": "HIGH PRESSURE TECHNOLOGIES LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930018P5017_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0098",
+   "name": "KAYDON RING & SEAL INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_SPE5EC19P0026_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0099",
+   "name": "ANDRITZ HYDRO CORP",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W9128F22P0066_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0100",
+   "name": "FLORIDA TURBINE TECHNOLOGIES, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA881415C0008_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0101",
+   "name": "MOMENTUS SPACE LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80AFRC25FA063_8000_80AFRC24DA008_8000",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0102",
+   "name": "BARKLEY ANDROSS CORP.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N6247325F0065_9700_N6247321D2603_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0103",
+   "name": "SCOGGINS' WELDING & MACHINE SHOP, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912EE25P0024_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0104",
+   "name": "COMSIS SOLUTIONS LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_70B06C21P00000252_7014_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0105",
+   "name": "RAVEN SERVICES CORP",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_47PD0425F0014_4740_47PD0319A0008_4740",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0106",
+   "name": "GE RENEWABLES US LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W9128F21P0116_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0107",
+   "name": "ASRC AEROSPACE CORP",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNC10E444T_8000_NNC06BA07B_8000",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0108",
+   "name": "BENCHMARK SPACE SYSTEMS INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC20C0222_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0109",
+   "name": "CUMMINS INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W9127S22P0068_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0110",
+   "name": "THE CHAMPION COMPANY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N6449825P2031_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0111",
+   "name": "ALPHACORE INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC22PA939_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0112",
+   "name": "PUMP INDUSTRIES, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912EF24P0023_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0113",
+   "name": "LP C & D INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912EP18P0001_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0114",
+   "name": "THE UNIVERSITY OF MISSISSIPPI",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_6913G626P800038_6901_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0115",
+   "name": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912D219P5039_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0116",
+   "name": "ONE STOP INDUSTRIES, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W911KF19PV313_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0117",
+   "name": "METIS DESIGN CORPORATION",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX14CD02C_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0118",
+   "name": "STORM CASTLE TECHNICAL PRODUCTS INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC22PB204_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0119",
+   "name": "PARKER HANNIFIN CORP",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W22G1F21F0114_9700_W22G1F18A0017_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0120",
+   "name": "COMPONENT REPAIR TECHNOLOGIES, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N6449826F0011_9700_N6449826D1002_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0121",
+   "name": "EXTREME DIAGNOSTICS, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX15CS04C_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0122",
+   "name": "VALCO INSTRUMENTS CO INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W91ZLK24P0072_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0123",
+   "name": "CATERPILLAR INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W91CRB18P5006_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0124",
+   "name": "BLUEHALO, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA881415C0007_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0125",
+   "name": "PD POWER SYSTEMS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912HQ23P0060_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0126",
+   "name": "SPECTRAL ENERGIES LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC23CA152_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0127",
+   "name": "RIX INDUSTRIES",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N6883617P0855_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0128",
+   "name": "SUPPLYCORE LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_SPE8E326FJ2ZG_9700_SPE8E323D0015_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0129",
+   "name": "AMENTUM TECHNOLOGY, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930011C0001_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0130",
+   "name": "PYRAMID CONTRACTING LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_70LGLY26FSSB00079_7015_70LGLY23DSSB00002_7015",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0131",
+   "name": "GENERAL ELECTRIC COMPANY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_SPE4AX19F3934_9700_SPE4AX19D9400_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0132",
+   "name": "SOUTH-TEK SYSTEMS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA812519PA013_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0133",
+   "name": "VANTON PUMP & EQUIPMENT CORP.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W519TC25P2358_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0134",
+   "name": "RDO AGRICULTURE EQUIPMENT CO",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV21P0052_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0135",
+   "name": "DUCHESNE, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA830723PB066_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0136",
+   "name": "RHOADS INDUSTRIES, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912BU20F0079_9700_W912BU17D0014_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0137",
+   "name": "QUALITY ELECTRIC SUPPLY, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912JB19P9011_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0138",
+   "name": "CREARE LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930019P1003_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0139",
+   "name": "PREVENTIVE MAINTENANCE SERVICES COMPANY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_GSP0817JA0055_4740_GS08P08JAD0006_4740",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0140",
+   "name": "THE WILL-BURT COMPANY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W911N226FA250_9700_W911N224D0024_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0141",
+   "name": "SULZER PUMP SERVICES US INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912HN21P5012_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0142",
+   "name": "ARCTOS TECHNOLOGY SOLUTIONS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA865021F2018_9700_FA865021D2014_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0143",
+   "name": "RAYTHEON COMPANY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W9113M16C0027_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0144",
+   "name": "HYPERCOMP INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930022C6003_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0145",
+   "name": "MIRAMAR INTERNATIONAL GROUP, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N4008524F6200_9700_N4008521D0026_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0146",
+   "name": "HEAVY MAINTENANCE SUPPLY INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W911KF24PV142_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0147",
+   "name": "GE OIL & GAS COMPRESSION SYSTEMS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_HSCG4016P49137_7008_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0148",
+   "name": "FLEXIAL CORP",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC17P0455_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0149",
+   "name": "INLAND CONTROL SYSTEMS LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W9127N23P0025_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0150",
+   "name": "MATHER & SONS PUMP SERVICE, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W9127N20P0160_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0151",
+   "name": "SOUTH DADE AIR CONDITIONING & REFRIGERATION INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_47PB0722F0086_4740_47PB0018D0008_4740",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0152",
+   "name": "JOHNSON CITY ELECTRIC COMPANY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_INF16PX02187_1448_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0153",
+   "name": "NOVOCURE INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_36C25522P0223_3600_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0154",
+   "name": "WHITNEY EQUIPMENT COMPANY LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912DW26PA063_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0155",
+   "name": "VALIN CORP",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930020P5023_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0156",
+   "name": "NETWORKS ELECTRONIC COMPANY, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q20F0064_9700_W31P4Q18D0019_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0157",
+   "name": "INNOVATIVE IMAGING & RESEARCH CORP",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX17CS09P_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0158",
+   "name": "RAYTHEON SOUTHEAST ASIA SYSTEMS COMPANY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q22C0034_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0159",
+   "name": "ELEVEN BRAVO GROUP, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_12505B24P0167_12H2_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0160",
+   "name": "FISHER SCIENTIFIC COMPANY L.L.C.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_SPE2DH21P2205_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0161",
+   "name": "OLGOONIK SPECIALTY CONTRACTORS LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_75N99020F00059_7529_75N99019A00018_7529",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0162",
+   "name": "PARABILIS SPACE TECHNOLOGIES, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA864920P0156_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0163",
+   "name": "URS GROUP, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_HQ014717F0027_9700_GS00F188CA_4732",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0164",
+   "name": "VWR INTERNATIONAL LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_SPE2D619F87V4_9700_SPE2DE18D0005_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0165",
+   "name": "TIDEWATER MACHINE COMPANY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N0017417P0121_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0166",
+   "name": "POLARIS, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930019P1012_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0167",
+   "name": "PEAK SCIENTIFIC INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N0042125P1273_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0168",
+   "name": "PFEIFFER VACUUM, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_DOCSB134115SU0683_1341_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0169",
+   "name": "CFD RESEARCH CORPORATION",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930022C6038_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0170",
+   "name": "REINER PUMP SYSTEMS INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912EF22P0030_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0171",
+   "name": "INCODEMA3D LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC20P0201_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0172",
+   "name": "ADAPTASPACE USA INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930020P5006_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0173",
+   "name": "CCI PRIME CONTRACTORS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_15F06725C0001092_1549_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0174",
+   "name": "INNOVATIVE SCIENTIFIC SOLUTIONS INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA865022F2012_9700_FA865022D2009_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0175",
+   "name": "LANTERIS SPACE LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNA10DA46C_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0176",
+   "name": "VAN BERGEN PETER J",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC18P0536_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0177",
+   "name": "URSA MAJOR TECHNOLOGIES, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930025C6011_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0178",
+   "name": "AIR NEW ZEALAND LIMITED",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_0001_9700_N0010414DF016_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0179",
+   "name": "HARRY MAYER GMBH",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912PB23P3093_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0180",
+   "name": "ORMOND, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX15CM09C_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0181",
+   "name": "CASCADE TECHNOLOGIES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX17CM21P_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0182",
+   "name": "SZY HOLDINGS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_SPE2DH24V2393_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0183",
+   "name": "ATVIROTECH INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W81XWH19P0166_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0184",
+   "name": "DIRECT LINE, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV22FJ174_9700_W56HZV21AJ012_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0185",
+   "name": "ATK LAUNCH SYSTEMS LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNM17AA40P_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0186",
+   "name": "FLEETWOOD INDUSTRIAL PRODUCTS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912BU23P0027_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0187",
+   "name": "LOCKHEED MARTIN CORP",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_QX10_9700_N0003011G0049_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0188",
+   "name": "ARCTIC SLOPE TECHNICAL SERVICES, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA881416C0003_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0189",
+   "name": "ANGELS GENERAL CONSTRUCTION INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV23FL149_9700_W56HZV20DL009_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0190",
+   "name": "LUNA INNOVATIONS INCORPORATED",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC18P2125_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0191",
+   "name": "PMR SERVICES III, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_140A2323F0300_1450_140A1621D0044_1450",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0192",
+   "name": "BLUSHIFT AEROSPACE INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC19C0410_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0193",
+   "name": "VSE CORPORATION",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N0025323F5013_9700_N0002422D4205_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0194",
+   "name": "MCCLAIN CONTRACTING CO INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNS15AA10C_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0195",
+   "name": "WOOD GROUP PRATT & WHITNEY INDUSTRIAL TURBINE SERVICES, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_70Z08525FDS021B00_7008_70Z08524DCU016B00_7008",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0196",
+   "name": "IOWA PUMP WORKS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912ES24P0080_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0197",
+   "name": "X-WAVE INNOVATIONS, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX17CS18P_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0198",
+   "name": "ATA ENGINEERING, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX17CM19P_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0199",
+   "name": "BROAD PEAK DEFENSE LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912EE20P0017_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0200",
+   "name": "NMH TECH, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_75D30125F20648_7523_47QTCA22D00B7_4732",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0201",
+   "name": "W.W. GRAINGER, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_47QSSC26F27XA_4732_47QSHA21A0017_4732",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0202",
+   "name": "LAB TECH SUPPORT",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_75D30125P20579_7523_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0203",
+   "name": "GLOYER-TAYLOR LABORATORIES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX15CK06C_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0204",
+   "name": "TUSAS MOTOR SANAYII A.S.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N6449825FX165_9700_N6449824D4006_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0205",
+   "name": "CAITTA INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA700025P0119_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0206",
+   "name": "AI SOLUTIONS INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80KSC024FA119_8000_NNK17LA01C_8000",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0207",
+   "name": "WECSYS LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_47QSHA21F0UMR_4732_GS06Q16GVAM019_4732",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0208",
+   "name": "NATIONAL INSTITUTE OF AEROSPACE ASSOCIATES",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNL13AC04T_8000_NNL13AA08B_8000",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0209",
+   "name": "VIRTUAL AEROSURFACE TECHNOLOGIES, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX17CS50P_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0210",
+   "name": "INTELLIGENT TOOL CORP",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC26P1324_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0211",
+   "name": "XYLEM WATER SOLUTIONS U.S.A., INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912ES18P0166_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0212",
+   "name": "JAMAICA BEARINGS CO., INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7MC19F0639_9700_SPE4A119G0001_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0213",
+   "name": "RJM SALES, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N0017324P5001_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0214",
+   "name": "SCANIVALVE CORP",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC24PB802_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0215",
+   "name": "ALLENTOWN, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_12639526P0237_12K3_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0216",
+   "name": "OWENS PUMP & EQUIPMENT LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W9127N18C0080_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0217",
+   "name": "AB SCIEX LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_HHSD2002017M93397P_7523_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0218",
+   "name": "IN SPACE, L.L.C.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930019P1008_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0219",
+   "name": "IBP CONSULTING, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_SPETA623P0488_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0220",
+   "name": "NIDAZ LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_1333ND19PNB680326_1341_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0221",
+   "name": "KYNTEC CORPORATION",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W911N221F0280_9700_W911N216D0011_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0222",
+   "name": "AIR SQUARED, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX17CM14P_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0223",
+   "name": "GEOPLASMA LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC19C0212_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0224",
+   "name": "SEACORP, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N6660418F1711_9700_N6660411D0558_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0225",
+   "name": "HOT FLUSH, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W50S8Y22P0003_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0226",
+   "name": "PLUS DESIGNS INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA239423CB046_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0227",
+   "name": "SPI MOBILE PULLEY WORKS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912PM22P0008_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0228",
+   "name": "WISECOM TECHNOLOGIES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_1333ND23PNB680282_1341_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0229",
+   "name": "MALMROSE HELI SERVICES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ24F0216_9700_W58RGZ19D0021_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0230",
+   "name": "COASTAL RAIL SOLUTIONS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_HSBP1017P00454_7014_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0231",
+   "name": "TRI-STATE WELDING & EQUIPMENT, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W44W9M18P0092_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0232",
+   "name": "RUST AUTOMATION & CONTROLS INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA822226PB016_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0233",
+   "name": "B & H INTERNATIONAL LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W9127N22P0142_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0234",
+   "name": "TEXAS A&M ENGINEERING EXPERIMENT STATION",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W911QX20P0083_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0235",
+   "name": "AIRTRONICS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ22F0474_9700_W58RGZ18D0041_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0236",
+   "name": "PUMPTECH, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912DW22P0034_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0237",
+   "name": "KURT J LESKER CO",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC20P1533_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0238",
+   "name": "JIM HOUSE & ASSOCIATES, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W911KF21PV108_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0239",
+   "name": "COMBUSTION RESEARCH & FLOW TECHNOLOGY INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930025P6002_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0240",
+   "name": "CRYOVATION LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N0017425P1178_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0241",
+   "name": "GOODWIN FACILITIES SOLUTIONS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_36C25626P0523_3600_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0242",
+   "name": "ADDITIVE MANUFACTURING & ENGINEERING, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC25PA833_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0243",
+   "name": "KIN-TEK ANALYTICAL, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC21P2002_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0244",
+   "name": "EXQUADRUM INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNM13AA04C_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0245",
+   "name": "AAMCOR HOLDINGS, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912EQ26FA015_9700_W912EQ23A0010_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0246",
+   "name": "FED SERVE LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA460025C0021_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0247",
+   "name": "ELKHORN WEST CONSTRUCTION, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA460025C0020_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0248",
+   "name": "CONNECTICUT CENTER FOR ADVANCED TECHNOLOGY, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC18P1712_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0249",
+   "name": "SRS CRISAFULLI INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912P922P0041_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0250",
+   "name": "MSE SUPPLIES LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC25PB697_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0251",
+   "name": "BAUER COMPRESSORS, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_70Z04025P50022B00_7008_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0252",
+   "name": "GOVERNMENT SCIENTIFIC SOURCE INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912HZ18PV084_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0253",
+   "name": "PRENTEX ALLOY FABRICATORS, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930021P6002_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0254",
+   "name": "GENERON IGS, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N0042126P1080_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0255",
+   "name": "COLORADO STANDBY, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_140R8125P0042_1425_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0256",
+   "name": "TDA RESEARCH, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W911QX19P0179_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0257",
+   "name": "CHEMRING ENERGETIC DEVICES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_SPRWA119F0061_9700_SPRWA119D0011_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0258",
+   "name": "FRONTIER ASTRONAUTICS LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC20C0226_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0259",
+   "name": "ROLLS-ROYCE NORTH AMERICAN TECHNOLOGIES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNC14CA29C_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0260",
+   "name": "MCQUADE AND BANNIGAN, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_HSCEOP07F01266_7012_GS06F0072S_4730",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0261",
+   "name": "GFS SUPPLY & SERVICES COMPANY, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W519TC23P2042_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0262",
+   "name": "TERA CONSULTING INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W911S219P2272_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0263",
+   "name": "PREMIER & COMPANIES, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_70B06C21F00001071_7014_GS21F0035T_4730",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0264",
+   "name": "OVERHAUL SUPPORT SERVICES, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ22F0439_9700_W58RGZ22D0069_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0265",
+   "name": "TECHNOLOGISTY LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W9127N25PA044_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0266",
+   "name": "AEROVIRONMENT, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_0014_9700_W31P4Q11D0032_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0267",
+   "name": "CARDINAL PUMP COMPANY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912P920P0046_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0268",
+   "name": "ENVIRONMENTAL ALTERNATIVES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N6449825FX070_9700_N6449824D4001_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0269",
+   "name": "FORT PECK MANUFACTURING INC & WEST ELECTRONICS INC JOINT VENTURE",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912GY18C0011_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0270",
+   "name": "THE JOHNS HOPKINS UNIVERSITY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNS11AA87P_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0271",
+   "name": "ROTH PUMP CO",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W519TC25P2003_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0272",
+   "name": "CHROMALLOY GAS TURBINE LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_1066_9700_N0010409DZD02_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0273",
+   "name": "USA PUMPS 24 LIMITED LIABILITY COMPANY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W911S226PA286_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0274",
+   "name": "ESTES INDUSTRIES, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA330026F0068_9700_FA330022D0009_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0275",
+   "name": "COFFIN TURBO PUMP INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N6449822P5356_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0276",
+   "name": "DREDGE CONSTRUCTORS LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912ES26PA028_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0277",
+   "name": "ALCYON, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q18F0165_9700_W31P4Q15A0005_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0278",
+   "name": "OUTPOST TECHNOLOGIES CORP",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC23CA133_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0279",
+   "name": "PREMIERE GENERATOR SERVICE",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912P519P0067_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0280",
+   "name": "ADVANCED VISION SYSTEMS INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_0006_9700_N0017416D0006_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0281",
+   "name": "ENSIGN-BICKFORD AEROSPACE & DEFENSE COMPANY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N0017425C0007_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0282",
+   "name": "OPTO-KNOWLEDGE SYSTEMS INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA864920C0326_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0283",
+   "name": "AZENTA, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_DOCSB134117SU0715_1341_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0284",
+   "name": "VERUS RESEARCH, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W900KK24F0045_9700_W900KK19D0007_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0285",
+   "name": "LABREPCO LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_HHSF223201310315G_7524_GS24F9018H_4730",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0286",
+   "name": "NATIONAL GRID CORPORATE SERVICES LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_DTMA95P20120065_6938_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0287",
+   "name": "MTU MAINTENANCE BERLIN- BRANDENBURG GMBH",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N0002420C4201_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0288",
+   "name": "T.G.V. ROCKETS INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930023C6027_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0289",
+   "name": "LOGZONE URBAN JV2, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_47PK1122F0022_4740_47PK0219D0005_4740",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0290",
+   "name": "STRIPES GLOBAL, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_36C25925P1186_3600_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0291",
+   "name": "PROTON ENERGY SYSTEMS INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_HHSF223201710429A_7524_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0292",
+   "name": "HONEYWELL INTERNATIONAL INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA126P0017_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0293",
+   "name": "AERODYNAMIC SOLUTIONS, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA865019C2925_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0294",
+   "name": "VOITH HYDRO INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912P925PA004_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0295",
+   "name": "DIXIE SCIENTIFIC SERVICES LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_HHSF223201710231P_7524_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0296",
+   "name": "ENVIRONMENTAL & MEDICAL GAS SERVICES, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_75D30125P20598_7523_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0297",
+   "name": "THE BOEING COMPANY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA820723F0008_9700_FA820717D0001_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0298",
+   "name": "HYSONIC TECHNOLOGIES, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA864924P0039_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0299",
+   "name": "ANALYTICAL SERVICES, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX14CC21C_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0300",
+   "name": "GEORGIA TECH RESEARCH CORP",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930022C6006_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0301",
+   "name": "UNITED SUPPORT SOLUTIONS - LMT INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N0017423F0018_9700_N0017423D0001_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0302",
+   "name": "GARVEY SPACECRAFT CORPORATION",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX17CM01C_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0303",
+   "name": "B & P CONSORT, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912EF21P0061_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0304",
+   "name": "HORIZON TECHNOLOGIES LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W50S8620P0024_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0305",
+   "name": "ALLIANT TECHSYSTEMS OPERATIONS LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q22F0008_9700_W31P4Q16D0002_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0306",
+   "name": "SOUTH INDUSTRIAL SERVICES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_12314425P0041_1205_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0307",
+   "name": "THE SCHEMMER ASSOCIATES INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_12805B24F0020_12H2_12805B23D0005_12H2",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0308",
+   "name": "EXO-ATMOSPHERIC TECHNOLOGIES LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930019P1504_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0309",
+   "name": "COFFIN TURBO PUMP SALES (EUROPE) BV",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N6817122P0018_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0310",
+   "name": "RANTEC POWER SYSTEMS INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W911N217C0002_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0311",
+   "name": "AEROJET ROCKETDYNE OF DE, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNC13TA66T_8000_NNC10BA13B_8000",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0312",
+   "name": "ALABAMA INDUSTRIAL DISTRIBUTORS INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W911KF18PV299_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0313",
+   "name": "SAM LOGISTICS AND SUPPLIES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W911S223P1083_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0314",
+   "name": "MSC INDUSTRIAL DIRECT CO., INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_47QSCC23F6G9X_4732_47QSCC21A0004_4732",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0315",
+   "name": "LEIDOS, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q20C0016_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0316",
+   "name": "METACOMP TECHNOLOGIES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA955008C0014_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0317",
+   "name": "PACIFIC SCIENTIFIC ENERGETIC MATERIALS CO CALIFORNIA LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA821325C0005_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0318",
+   "name": "ACD, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_SPMYM116M1468_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0319",
+   "name": "L & S ELECTRIC INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W9127815C0020_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0320",
+   "name": "DOUBLE F IRRIGATION LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912DQ23P1030_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0321",
+   "name": "LEYBOLD USA INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC21P2464_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0322",
+   "name": "THE ENTWISTLE COMPANY LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q24C0016_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0323",
+   "name": "RESTEK CORP",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_68HE0521P0012_6800_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0324",
+   "name": "PHYSICAL SCIENCES INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930024C6012_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0325",
+   "name": "HAGLER SYSTEMS, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W9127N19P0028_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0326",
+   "name": "MEDINASK LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W50S8524PA025_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0327",
+   "name": "GATOR PUMP INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912DQ19P1021_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0328",
+   "name": "BRUCE-ROGERS COMPANY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_INP16PX02361_1443_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0329",
+   "name": "THOMPSON PUMP AND MANUFACTURING COMPANY, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912EP18C0002_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0330",
+   "name": "NATIONAL PUMP AND PROCESS, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912EF20P0038_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0331",
+   "name": "THE AEROSPACE CORPORATION",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNM17AA11T_8000_NNM12AA01B_8000",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0332",
+   "name": "KIPPER TOOL COMPANY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W91ZLK20P0067_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0333",
+   "name": "INNOVATION PARTNERS PLUS INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912CH24P0014_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0334",
+   "name": "ASTROBOTIC TECHNOLOGY INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930024P6009_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0335",
+   "name": "QANA THERAPEUTICS INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_75N91024C00008_7529_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0336",
+   "name": "BEACON INDUSTRIES, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC25C0151_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0337",
+   "name": "TEC-MASTERS, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC19P1576_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0338",
+   "name": "NORTH AMERICAN MANUFACTURING PROS LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC25PB216_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0339",
+   "name": "H & H ELECTRIC CO INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_70Z08218PPAT00300_7008_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0340",
+   "name": "PURDUE UNIVERSITY",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC18P0415_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0341",
+   "name": "THERMO ELECTRON NORTH AMERICA LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_HHSN281201700017PC_7529_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0342",
+   "name": "ANASPHERE, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX17CL36P_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0343",
+   "name": "FRONTIER AEROSPACE CORP",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC18P2152_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0344",
+   "name": "DAN ENTERPRISES TEAM LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W9127N22P0019_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0345",
+   "name": "HEIL TRAILER INTERNATIONAL LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912CH25F0431_9700_W56HZV20D0047_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0346",
+   "name": "METROLASER, INCORPORATED",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX17CS04C_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0347",
+   "name": "XOMETRY, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N0024425PS102_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0348",
+   "name": "ECOLAB INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_HHSD2002015M63579P_7523_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0349",
+   "name": "IFCO RECYCLING, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_15JA6926P00000009_1501_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0350",
+   "name": "S & D MECHANICAL SERVICES, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912JB18P5046_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0351",
+   "name": "PROFESSIONALS HIR LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_47PJ0022F0040_4740_47PJ0021D0038_4740",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0352",
+   "name": "IDEAL VACUUM PRODUCTS, LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80NSSC23PC294_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0353",
+   "name": "KELLY GENERATOR & EQUIPMENT INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_DOCST133018SE0936_1330_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0354",
+   "name": "CS&P TECHNOLOGIES, LP",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930020P5022_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0355",
+   "name": "VANDEELAY INDUSTRIAL PARTS & SUPPLIES LLC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W911KF26PVA04_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0356",
+   "name": "BURHANI ENTERPRISES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912QR22P0104_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0357",
+   "name": "K2M DESIGN, INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_80GRC022F0025_8000_80GRC019D0006_8000",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0358",
+   "name": "MOOG INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W50RAJ23C0003_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0359",
+   "name": "LAUNCHER INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA880820C0007_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0360",
+   "name": "GENERAL DYNAMICS OTS (AEROSPACE), INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N0025309C0025_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0361",
+   "name": "TSLS ENTERPRISES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_70Z03325PSEAT0138_7008_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0362",
+   "name": "HYBIRD SPACE SYSTEMS INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA864924P0287_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0363",
+   "name": "STREAMLINE AUTOMATION LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA864922P1009_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0364",
+   "name": "ANDAUR GROUP, LLC, THE",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_EP176000017_6800_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0365",
+   "name": "SAMYAK SOLUTIONS, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_1333ND25FNB640273_1341_GS07F052BA_4732",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0366",
+   "name": "GENERAL DYNAMICS ORDNANCE & TACTICAL SYSTEMS, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N6893620P0150_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0367",
+   "name": "BALCO LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912EF18P0070_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0368",
+   "name": "AEROJET ROCKETDYNE, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912HQ15C0002_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0369",
+   "name": "WASTEWATER SOLUTIONS LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912EF21P0034_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0370",
+   "name": "BARNHART CRANE AND RIGGING CO.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_W912EQ23C0004_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0371",
+   "name": "SPARC RESEARCH LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930025C6023_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0372",
+   "name": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA881416C0009_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0373",
+   "name": "VENTURA ENERGY SYSTEMS LLC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA865016C7611_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0374",
+   "name": "BLAZETECH CORPORATION",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_FA930018P1012_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0375",
+   "name": "MULTI-MAC JV",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_N4008521F6036_9700_N6247019D4010_9700",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0376",
+   "name": "STREAMLINE NUMERICS, INC.",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_NNX17CS15P_8000_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0377",
+   "name": "CENMED ENTERPRISES INC",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_SPE2DH26V0540_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  },
+  {
+   "id": "SA-0378",
+   "name": "RHINESTAHL CORPORATION",
+   "grade": "reported",
+   "tier": "P",
+   "as_of": "2026-11-25",
+   "source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A619PB407_9700_-NONE-_-NONE-",
+   "jurisdiction": null,
+   "ultimate_parent": null
+  }
+ ]
+}

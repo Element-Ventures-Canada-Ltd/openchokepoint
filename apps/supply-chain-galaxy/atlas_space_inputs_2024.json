@@ -1,0 +1,780 @@
+{
+ "meta": {
+  "source": "Growth Lab at Harvard University, The Atlas of Economic Complexity",
+  "licence": "CC0 1.0 (Harvard Dataverse doi:10.7910/DVN/T4CHWJ, file hs92_country_product_year_4)",
+  "hs_revision": "HS 1992, 4-digit",
+  "year": 2024,
+  "retrieved": "2026-12-06",
+  "note": "Export values as reported in the Atlas; derived selection only (top 6 exporters per product class)."
+ },
+ "products": {
+  "8412": {
+   "name": "Other engines and motors",
+   "world_exports_usd": 24854551023,
+   "pci": 0.69,
+   "top": [
+    {
+     "iso3": "USA",
+     "usd": 4255875452,
+     "share": 0.1712,
+     "rca": 1.83
+    },
+    {
+     "iso3": "CHN",
+     "usd": 3946182767,
+     "share": 0.1588,
+     "rca": 0.96
+    },
+    {
+     "iso3": "DEU",
+     "usd": 2902213150,
+     "share": 0.1168,
+     "rca": 1.58
+    },
+    {
+     "iso3": "GBR",
+     "usd": 1227272952,
+     "share": 0.0494,
+     "rca": 2.47
+    },
+    {
+     "iso3": "ITA",
+     "usd": 931612729,
+     "share": 0.0375,
+     "rca": 1.18
+    },
+    {
+     "iso3": "DNK",
+     "usd": 924302718,
+     "share": 0.0372,
+     "rca": 6.93
+    }
+   ],
+   "canada": {
+    "rank": 8,
+    "usd": 758872847,
+    "share": 0.0305
+   }
+  },
+  "8413": {
+   "name": "Pumps for liquids",
+   "world_exports_usd": 72353041530,
+   "pci": 0.54,
+   "top": [
+    {
+     "iso3": "CHN",
+     "usd": 13140915791,
+     "share": 0.1816,
+     "rca": 1.11
+    },
+    {
+     "iso3": "DEU",
+     "usd": 10223712737,
+     "share": 0.1413,
+     "rca": 1.91
+    },
+    {
+     "iso3": "USA",
+     "usd": 9298974837,
+     "share": 0.1285,
+     "rca": 1.38
+    },
+    {
+     "iso3": "ITA",
+     "usd": 4910261428,
+     "share": 0.0679,
+     "rca": 2.15
+    },
+    {
+     "iso3": "JPN",
+     "usd": 3149606299,
+     "share": 0.0435,
+     "rca": 1.38
+    },
+    {
+     "iso3": "MEX",
+     "usd": 2774955930,
+     "share": 0.0384,
+     "rca": 1.32
+    }
+   ],
+   "canada": {
+    "rank": 12,
+    "usd": 1566622720,
+    "share": 0.0217
+   }
+  },
+  "8481": {
+   "name": "Appliances for thermostatically controlled valves",
+   "world_exports_usd": 105886270062,
+   "pci": 0.86,
+   "top": [
+    {
+     "iso3": "CHN",
+     "usd": 21927685549,
+     "share": 0.2071,
+     "rca": 1.27
+    },
+    {
+     "iso3": "DEU",
+     "usd": 13963689173,
+     "share": 0.1319,
+     "rca": 1.8
+    },
+    {
+     "iso3": "USA",
+     "usd": 13808305729,
+     "share": 0.1304,
+     "rca": 1.41
+    },
+    {
+     "iso3": "ITA",
+     "usd": 8905984519,
+     "share": 0.0841,
+     "rca": 2.69
+    },
+    {
+     "iso3": "JPN",
+     "usd": 3942169985,
+     "share": 0.0372,
+     "rca": 1.19
+    },
+    {
+     "iso3": "GBR",
+     "usd": 3637763476,
+     "share": 0.0344,
+     "rca": 1.74
+    }
+   ],
+   "canada": {
+    "rank": 20,
+    "usd": 1209467393,
+    "share": 0.0114
+   }
+  },
+  "8482": {
+   "name": "Ball or roller bearings",
+   "world_exports_usd": 29748246644,
+   "pci": 1.11,
+   "top": [
+    {
+     "iso3": "CHN",
+     "usd": 6137120722,
+     "share": 0.2063,
+     "rca": 1.26
+    },
+    {
+     "iso3": "DEU",
+     "usd": 4341264903,
+     "share": 0.1459,
+     "rca": 1.97
+    },
+    {
+     "iso3": "JPN",
+     "usd": 3201744766,
+     "share": 0.1076,
+     "rca": 3.4
+    },
+    {
+     "iso3": "USA",
+     "usd": 2682576167,
+     "share": 0.0902,
+     "rca": 0.97
+    },
+    {
+     "iso3": "FRA",
+     "usd": 1473921123,
+     "share": 0.0495,
+     "rca": 1.65
+    },
+    {
+     "iso3": "ITA",
+     "usd": 1217732424,
+     "share": 0.0409,
+     "rca": 1.3
+    }
+   ],
+   "canada": {
+    "rank": 19,
+    "usd": 358501917,
+    "share": 0.0121
+   }
+  },
+  "8484": {
+   "name": "Gaskets and similar joints of metal sheeting",
+   "world_exports_usd": 4860511769,
+   "pci": 0.6,
+   "top": [
+    {
+     "iso3": "DEU",
+     "usd": 894688878,
+     "share": 0.1841,
+     "rca": 2.53
+    },
+    {
+     "iso3": "USA",
+     "usd": 760234422,
+     "share": 0.1564,
+     "rca": 1.71
+    },
+    {
+     "iso3": "CHN",
+     "usd": 481663256,
+     "share": 0.0991,
+     "rca": 0.61
+    },
+    {
+     "iso3": "JPN",
+     "usd": 354125232,
+     "share": 0.0729,
+     "rca": 2.34
+    },
+    {
+     "iso3": "FRA",
+     "usd": 263961540,
+     "share": 0.0543,
+     "rca": 1.83
+    },
+    {
+     "iso3": "GBR",
+     "usd": 229879053,
+     "share": 0.0473,
+     "rca": 2.42
+    }
+   ],
+   "canada": {
+    "rank": 27,
+    "usd": 24660505,
+    "share": 0.0051
+   }
+  },
+  "8505": {
+   "name": "Electromagnets",
+   "world_exports_usd": 10009148787,
+   "pci": 1.34,
+   "top": [
+    {
+     "iso3": "CHN",
+     "usd": 4322414447,
+     "share": 0.4318,
+     "rca": 2.64
+    },
+    {
+     "iso3": "DEU",
+     "usd": 1088577318,
+     "share": 0.1088,
+     "rca": 1.48
+    },
+    {
+     "iso3": "JPN",
+     "usd": 888704091,
+     "share": 0.0888,
+     "rca": 2.82
+    },
+    {
+     "iso3": "USA",
+     "usd": 537645407,
+     "share": 0.0537,
+     "rca": 0.58
+    },
+    {
+     "iso3": "VNM",
+     "usd": 325086757,
+     "share": 0.0325,
+     "rca": 1.51
+    },
+    {
+     "iso3": "FRA",
+     "usd": 261129516,
+     "share": 0.0261,
+     "rca": 0.87
+    }
+   ],
+   "canada": {
+    "rank": 27,
+    "usd": 39075640,
+    "share": 0.0039
+   }
+  },
+  "7504": {
+   "name": "7504",
+   "world_exports_usd": 1141318858,
+   "pci": 0.94,
+   "top": [
+    {
+     "iso3": "CAN",
+     "usd": 304697671,
+     "share": 0.267,
+     "rca": 10.42
+    },
+    {
+     "iso3": "JPN",
+     "usd": 126808194,
+     "share": 0.1111,
+     "rca": 3.56
+    },
+    {
+     "iso3": "USA",
+     "usd": 121631135,
+     "share": 0.1066,
+     "rca": 1.16
+    },
+    {
+     "iso3": "CHN",
+     "usd": 118361125,
+     "share": 0.1037,
+     "rca": 0.64
+    },
+    {
+     "iso3": "GBR",
+     "usd": 113884860,
+     "share": 0.0998,
+     "rca": 5.08
+    },
+    {
+     "iso3": "DEU",
+     "usd": 73572530,
+     "share": 0.0645,
+     "rca": 0.88
+    }
+   ],
+   "canada": {
+    "rank": 1,
+    "usd": 304697671,
+    "share": 0.267
+   }
+  },
+  "7505": {
+   "name": "Nickel bars, wire etc.",
+   "world_exports_usd": 4715765732,
+   "pci": 1.59,
+   "top": [
+    {
+     "iso3": "USA",
+     "usd": 1379702608,
+     "share": 0.2926,
+     "rca": 3.16
+    },
+    {
+     "iso3": "DEU",
+     "usd": 568102152,
+     "share": 0.1205,
+     "rca": 1.64
+    },
+    {
+     "iso3": "FRA",
+     "usd": 385738150,
+     "share": 0.0818,
+     "rca": 2.73
+    },
+    {
+     "iso3": "ITA",
+     "usd": 378800550,
+     "share": 0.0803,
+     "rca": 2.56
+    },
+    {
+     "iso3": "GBR",
+     "usd": 373101812,
+     "share": 0.0791,
+     "rca": 3.99
+    },
+    {
+     "iso3": "AUT",
+     "usd": 359255994,
+     "share": 0.0762,
+     "rca": 8.21
+    }
+   ],
+   "canada": {
+    "rank": 21,
+    "usd": 18202168,
+    "share": 0.0039
+   }
+  },
+  "8108": {
+   "name": "Titanium",
+   "world_exports_usd": 8042055436,
+   "pci": 1.06,
+   "top": [
+    {
+     "iso3": "USA",
+     "usd": 2269591137,
+     "share": 0.2822,
+     "rca": 3.05
+    },
+    {
+     "iso3": "CHN",
+     "usd": 956587397,
+     "share": 0.1189,
+     "rca": 0.73
+    },
+    {
+     "iso3": "GBR",
+     "usd": 879953603,
+     "share": 0.1094,
+     "rca": 5.53
+    },
+    {
+     "iso3": "RUS",
+     "usd": 631667554,
+     "share": 0.0785,
+     "rca": 4.95
+    },
+    {
+     "iso3": "JPN",
+     "usd": 625861224,
+     "share": 0.0778,
+     "rca": 2.47
+    },
+    {
+     "iso3": "DEU",
+     "usd": 596957519,
+     "share": 0.0742,
+     "rca": 1.01
+    }
+   ],
+   "canada": {
+    "rank": 10,
+    "usd": 121754544,
+    "share": 0.0151
+   }
+  },
+  "8101": {
+   "name": "Tungsten (wolfram)",
+   "world_exports_usd": 1290671996,
+   "pci": 1.01,
+   "top": [
+    {
+     "iso3": "CHN",
+     "usd": 272656559,
+     "share": 0.2113,
+     "rca": 1.3
+    },
+    {
+     "iso3": "DEU",
+     "usd": 213439589,
+     "share": 0.1654,
+     "rca": 2.27
+    },
+    {
+     "iso3": "USA",
+     "usd": 150935277,
+     "share": 0.1169,
+     "rca": 1.27
+    },
+    {
+     "iso3": "JPN",
+     "usd": 120241234,
+     "share": 0.0932,
+     "rca": 2.98
+    },
+    {
+     "iso3": "AUT",
+     "usd": 73427946,
+     "share": 0.0569,
+     "rca": 6.18
+    },
+    {
+     "iso3": "GBR",
+     "usd": 46267792,
+     "share": 0.0358,
+     "rca": 1.82
+    }
+   ],
+   "canada": {
+    "rank": 11,
+    "usd": 26660436,
+    "share": 0.0207
+   }
+  },
+  "8105": {
+   "name": "Cobalt",
+   "world_exports_usd": 4731386138,
+   "pci": -1.77,
+   "top": [
+    {
+     "iso3": "COD",
+     "usd": 2468929369,
+     "share": 0.5218,
+     "rca": 421.93
+    },
+    {
+     "iso3": "USA",
+     "usd": 413311453,
+     "share": 0.0874,
+     "rca": 0.93
+    },
+    {
+     "iso3": "CAN",
+     "usd": 240982111,
+     "share": 0.0509,
+     "rca": 1.95
+    },
+    {
+     "iso3": "CHN",
+     "usd": 214050645,
+     "share": 0.0452,
+     "rca": 0.27
+    },
+    {
+     "iso3": "GBR",
+     "usd": 204726230,
+     "share": 0.0433,
+     "rca": 2.16
+    },
+    {
+     "iso3": "NOR",
+     "usd": 141393361,
+     "share": 0.0299,
+     "rca": 4.25
+    }
+   ],
+   "canada": {
+    "rank": 3,
+    "usd": 240982111,
+    "share": 0.0509
+   }
+  },
+  "7601": {
+   "name": "Unwrought aluminum",
+   "world_exports_usd": 67005818131,
+   "pci": -1.56,
+   "top": [
+    {
+     "iso3": "CAN",
+     "usd": 8130385804,
+     "share": 0.1213,
+     "rca": 4.8
+    },
+    {
+     "iso3": "RUS",
+     "usd": 6280860114,
+     "share": 0.0937,
+     "rca": 6.05
+    },
+    {
+     "iso3": "ARE",
+     "usd": 5904659186,
+     "share": 0.0881,
+     "rca": 8.69
+    },
+    {
+     "iso3": "IND",
+     "usd": 4718442166,
+     "share": 0.0704,
+     "rca": 3.41
+    },
+    {
+     "iso3": "MYS",
+     "usd": 4640622352,
+     "share": 0.0693,
+     "rca": 4.29
+    },
+    {
+     "iso3": "AUS",
+     "usd": 3140479311,
+     "share": 0.0469,
+     "rca": 3.47
+    }
+   ],
+   "canada": {
+    "rank": 1,
+    "usd": 8130385804,
+    "share": 0.1213
+   }
+  },
+  "8802": {
+   "name": "Other aircraft and spacecraft",
+   "world_exports_usd": 119921623275,
+   "pci": -0.08,
+   "top": [
+    {
+     "iso3": "FRA",
+     "usd": 30871784961,
+     "share": 0.2574,
+     "rca": 8.52
+    },
+    {
+     "iso3": "DEU",
+     "usd": 24641018751,
+     "share": 0.2055,
+     "rca": 2.77
+    },
+    {
+     "iso3": "USA",
+     "usd": 12403417744,
+     "share": 0.1034,
+     "rca": 1.11
+    },
+    {
+     "iso3": "CAN",
+     "usd": 8937758335,
+     "share": 0.0745,
+     "rca": 2.86
+    },
+    {
+     "iso3": "IRL",
+     "usd": 6616303802,
+     "share": 0.0552,
+     "rca": 4.77
+    },
+    {
+     "iso3": "IND",
+     "usd": 5996810504,
+     "share": 0.05,
+     "rca": 2.34
+    }
+   ],
+   "canada": {
+    "rank": 4,
+    "usd": 8937758335,
+    "share": 0.0745
+   }
+  },
+  "8803": {
+   "name": "Parts of other aircraft",
+   "world_exports_usd": 71518862133,
+   "pci": 0.06,
+   "top": [
+    {
+     "iso3": "GBR",
+     "usd": 12871081381,
+     "share": 0.18,
+     "rca": 9.1
+    },
+    {
+     "iso3": "FRA",
+     "usd": 8361685557,
+     "share": 0.1169,
+     "rca": 3.91
+    },
+    {
+     "iso3": "DEU",
+     "usd": 8254334037,
+     "share": 0.1154,
+     "rca": 1.57
+    },
+    {
+     "iso3": "USA",
+     "usd": 7058968509,
+     "share": 0.0987,
+     "rca": 1.07
+    },
+    {
+     "iso3": "SGP",
+     "usd": 3780969484,
+     "share": 0.0529,
+     "rca": 3.19
+    },
+    {
+     "iso3": "CAN",
+     "usd": 3080066831,
+     "share": 0.0431,
+     "rca": 1.67
+    }
+   ],
+   "canada": {
+    "rank": 6,
+    "usd": 3080066831,
+    "share": 0.0431
+   }
+  },
+  "8542": {
+   "name": "Electronic integrated circuits",
+   "world_exports_usd": 768908635178,
+   "pci": 1.53,
+   "top": [
+    {
+     "iso3": "CHN",
+     "usd": 139074805652,
+     "share": 0.1809,
+     "rca": 1.43
+    },
+    {
+     "iso3": "TWN",
+     "usd": 138777180263,
+     "share": 0.1805,
+     "rca": 7.84
+    },
+    {
+     "iso3": "KOR",
+     "usd": 112320538310,
+     "share": 0.1461,
+     "rca": 5.47
+    },
+    {
+     "iso3": "SGP",
+     "usd": 77798574999,
+     "share": 0.1012,
+     "rca": 7.88
+    },
+    {
+     "iso3": "MYS",
+     "usd": 70731009152,
+     "share": 0.092,
+     "rca": 7.2
+    },
+    {
+     "iso3": "USA",
+     "usd": 47146589239,
+     "share": 0.0613,
+     "rca": 0.86
+    }
+   ],
+   "canada": {
+    "rank": 26,
+    "usd": 594621324,
+    "share": 0.0008
+   }
+  },
+  "9014": {
+   "name": "Navigational instruments",
+   "world_exports_usd": 7389588469,
+   "pci": 0.71,
+   "top": [
+    {
+     "iso3": "USA",
+     "usd": 1192330170,
+     "share": 0.1614,
+     "rca": 1.78
+    },
+    {
+     "iso3": "GBR",
+     "usd": 1155007495,
+     "share": 0.1563,
+     "rca": 8.07
+    },
+    {
+     "iso3": "FRA",
+     "usd": 770326618,
+     "share": 0.1042,
+     "rca": 3.56
+    },
+    {
+     "iso3": "NLD",
+     "usd": 512072931,
+     "share": 0.0693,
+     "rca": 2.54
+    },
+    {
+     "iso3": "DEU",
+     "usd": 503117956,
+     "share": 0.0681,
+     "rca": 0.95
+    },
+    {
+     "iso3": "SGP",
+     "usd": 317104164,
+     "share": 0.0429,
+     "rca": 2.64
+    }
+   ],
+   "canada": {
+    "rank": 7,
+    "usd": 267536179,
+    "share": 0.0362
+   }
+  }
+ }
+}

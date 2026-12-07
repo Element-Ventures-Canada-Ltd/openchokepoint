@@ -3,3 +3,5 @@ OpenChokepoint (working name)
 
 This product includes software licensed under the Apache License, Version 2.0.
 Documentation and data are licensed under the Open Government Licence – Canada 2.0.
+
+Trade context in apps/supply-chain-galaxy uses data from the Atlas of Economic Complexity, Growth Lab at Harvard University (CC0 1.0), including atlas_space_inputs_2024.json (derived selection). Cited as a courtesy.

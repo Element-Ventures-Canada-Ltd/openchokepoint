@@ -1,0 +1,2143 @@
+{
+  "metadata": {
+    "version": "0.3.0",
+    "as_of": "2026-11-22",
+    "purpose": "research sponsor proposal demonstrator",
+    "status": "design_and_synthetic_tests_only",
+    "baseline": "student_competition_cohort",
+    "anchor": "regional site planning assumption",
+    "agreements": "not_drafted",
+    "actual_learner_records": 0,
+    "runtime": {
+      "python": "3.12.14",
+      "openpyxl": "3.1.5",
+      "jsonschema": "4.23.0"
+    },
+    "limitations": [
+      "No external issuer acceptance, actual student validation, live integration, research sponsor sponsorship or partner commitment demonstrated.",
+      "No official credential clause-level mapping approved.",
+      "Synthetic fixtures are not workforce actuals."
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "P01",
+      "title": "Element Ventures people and human capital design note",
+      "locator": "User-supplied PDF, pp. 7–14",
+      "as_of": "2026-11-13",
+      "limitation": "Project baseline: tier S workforce estimates, not forecasts; EV prime designations, agreements planned."
+    },
+    {
+      "source_id": "U01",
+      "title": "User scope decisions and approval",
+      "locator": "Conversation 22 November 2026, 15:21 and 15:25 MST",
+      "as_of": "2026-11-22",
+      "limitation": "research sponsor proposal; student cohorts; regional site planning anchor; no draft agreements; two pilots before 17 outlines."
+    },
+    {
+      "source_id": "W01",
+      "title": "CCAA certification",
+      "locator": "https://avaerocouncil.ca/certification",
+      "as_of": "2026-11-22",
+      "limitation": "Certifier/program pathway candidate; full tasks, eligibility, simulation acceptance and issuing scope require written confirmation."
+    },
+    {
+      "source_id": "W02",
+      "title": "CCAA Space Systems Technician",
+      "locator": "https://avaerocouncil.ca/certification/standard/space-systems-technician",
+      "as_of": "2026-11-22",
+      "limitation": "Published occupational overview; no approved clause-level mapping in this package."
+    },
+    {
+      "source_id": "W03",
+      "title": "Transport Canada commercial space launch",
+      "locator": "https://tc.canada.ca/en/aviation/commercial-space-launches-canada",
+      "as_of": "2026-11-22",
+      "limitation": "Operator authorization pathway; not assumed individual RSO credential."
+    },
+    {
+      "source_id": "W04",
+      "title": "SSH Full Accreditation",
+      "locator": "https://www.ssih.org/full-accreditation",
+      "as_of": "2026-11-22",
+      "limitation": "Healthcare program accreditation; not aerospace occupational recognition."
+    },
+    {
+      "source_id": "W05",
+      "title": "SSH CHSE",
+      "locator": "https://www.ssih.org/chse",
+      "as_of": "2026-11-22",
+      "limitation": "Simulation educator certification; not generic learner or clinical licensure."
+    },
+    {
+      "source_id": "W06",
+      "title": "SESAM Accreditation",
+      "locator": "https://sesamsociety.org/accreditation/",
+      "as_of": "2026-11-22",
+      "limitation": "Separate healthcare institutional pathway; obtain current requirements directly."
+    },
+    {
+      "source_id": "W07",
+      "title": "Engineering regulators",
+      "locator": "https://engineerscanada.ca/regulatory-excellence/engineering-regulators",
+      "as_of": "2026-11-22",
+      "limitation": "Select applicable regulator and scope, Ontario anchor does not replace jurisdiction review."
+    },
+    {
+      "source_id": "W08",
+      "title": "Engineering international mobility",
+      "locator": "https://engineerscanada.ca/become-an-engineer/agreements-on-international-mobility",
+      "as_of": "2026-11-22",
+      "limitation": "Recognition and licensing conditions remain jurisdiction-dependent."
+    },
+    {
+      "source_id": "W09",
+      "title": "Washington Accord",
+      "locator": "https://engineerscanada.ca/accreditation/the-washington-accord",
+      "as_of": "2026-11-22",
+      "limitation": "Academic program recognition, not automatic occupational licence."
+    },
+    {
+      "source_id": "W10",
+      "title": "NRCan NDT",
+      "locator": "https://natural-resources.canada.ca/science-data/non-destructive-testing/about-certification-ndt",
+      "as_of": "2026-11-22",
+      "limitation": "Method, level, sector and receiving-customer scope matter."
+    },
+    {
+      "source_id": "W11",
+      "title": "CWB qualification testing",
+      "locator": "https://www.cwbgroup.org/services/certification/welder-qualification-testing",
+      "as_of": "2026-11-22",
+      "limitation": "Code/process/product and employer scope; not blanket aerospace/pressure approval."
+    },
+    {
+      "source_id": "W12",
+      "title": "IAQG Authentication",
+      "locator": "https://authentication.iaqg.org/",
+      "as_of": "2026-11-22",
+      "limitation": "Third-party auditor pathway separate from internal QA work; current rules to verify."
+    },
+    {
+      "source_id": "W13",
+      "title": "UK CAA training",
+      "locator": "https://www.caa.co.uk/space/guidance/training-requirements/",
+      "as_of": "2026-11-22",
+      "limitation": "Foreign launch-training comparator, not Canadian personal licence."
+    },
+    {
+      "source_id": "W14",
+      "title": "FAA commercial space",
+      "locator": "https://www.faa.gov/space",
+      "as_of": "2026-11-22",
+      "limitation": "US regulatory comparator, not automatic portability."
+    },
+    {
+      "source_id": "W15",
+      "title": "NATO DIANA",
+      "locator": "https://www.diana.nato.int/faq/how-will-the-diana-accelerator-programme-work.html",
+      "as_of": "2026-11-22",
+      "limitation": "Innovation accelerator/testing ecosystem, not personnel certifier."
+    },
+    {
+      "source_id": "W16",
+      "title": "Industry association C",
+      "locator": "https://space-canada.ca/team",
+      "as_of": "2026-11-22",
+      "limitation": "Sector association; member employment is not an association hiring commitment."
+    },
+    {
+      "source_id": "W17",
+      "title": "NIST NICE",
+      "locator": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center",
+      "as_of": "2026-11-22",
+      "limitation": "Cyber workforce framework, not personal certification."
+    },
+    {
+      "source_id": "W18",
+      "title": "O*NET",
+      "locator": "https://www.onetonline.org/",
+      "as_of": "2026-11-22",
+      "limitation": "US occupational comparison; not recognition."
+    },
+    {
+      "source_id": "W19",
+      "title": "NOC",
+      "locator": "https://www.canada.ca/en/employment-social-development/services/noc.html",
+      "as_of": "2026-11-22",
+      "limitation": "Canadian occupation classification; exact task crosswalk pending."
+    },
+    {
+      "source_id": "D01",
+      "title": "Original v0.3 assessment/evidence design",
+      "locator": "This package",
+      "as_of": "2026-11-22",
+      "limitation": "All scenario scripts, rubrics, targets and test rules are proposals; not approved occupational standards."
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "EV",
+      "name": "Element Ventures",
+      "role": "proposal originator and proposed evidence-service designer",
+      "commitment": "proposal_only",
+      "source_id": "U01"
+    },
+    {
+      "organization_id": "LC",
+      "name": "Training partner A",
+      "role": "proposed curriculum/training/competition/evidence partner",
+      "commitment": "not_drafted",
+      "source_id": "P01"
+    },
+    {
+      "organization_id": "Institute B",
+      "name": "Institute partner B",
+      "role": "proposed curriculum/training/assessment-evidence partner",
+      "commitment": "not_drafted",
+      "source_id": "P01"
+    },
+    {
+      "organization_id": "GCC",
+      "name": "Regional anchor site",
+      "role": "planning anchor in a regional site; operation not verified",
+      "commitment": "planning_assumption",
+      "source_id": "U01"
+    },
+    {
+      "organization_id": "SC",
+      "name": "Industry association C",
+      "role": "proposed convenor and member-employer access",
+      "commitment": "not_contacted",
+      "source_id": "W16"
+    },
+    {
+      "organization_id": "Simulation provider D",
+      "name": "Simulation provider D",
+      "role": "user-nominated employer/technical validation candidate",
+      "commitment": "not_contacted",
+      "source_id": "U01"
+    },
+    {
+      "organization_id": "PW",
+      "name": "Engine maker E",
+      "role": "user-nominated employer/technical validation candidate; legal entity/site unresolved",
+      "commitment": "not_contacted",
+      "source_id": "U01"
+    },
+    {
+      "organization_id": "research sponsor",
+      "name": "research sponsor",
+      "role": "intended proposal audience; sponsorship not established",
+      "commitment": "proposal_only",
+      "source_id": "U01"
+    },
+    {
+      "organization_id": "CCAA",
+      "name": "Sector council F",
+      "role": "independent occupational/credential pathway candidate; scope confirmation required",
+      "commitment": "not_contacted",
+      "source_id": "W01"
+    },
+    {
+      "organization_id": "EXT",
+      "name": "Synthetic independent review body",
+      "role": "TEST ONLY, no real recognition",
+      "commitment": "synthetic_only",
+      "source_id": "D01"
+    }
+  ],
+  "roles": [
+    {
+      "organization_id": "LC",
+      "function": "curriculum",
+      "proposed_role": "responsible_candidate",
+      "decision_limit": "Ownership/licensing to establish",
+      "agreement_status": "not_drafted"
+    },
+    {
+      "organization_id": "LC",
+      "function": "delivery",
+      "proposed_role": "responsible_candidate",
+      "decision_limit": "Proposed training/competition delivery",
+      "agreement_status": "not_drafted"
+    },
+    {
+      "organization_id": "LC",
+      "function": "assessment_evidence",
+      "proposed_role": "responsible_candidate",
+      "decision_limit": "Qualified assessors; scheme-specific acceptance pending",
+      "agreement_status": "not_drafted"
+    },
+    {
+      "organization_id": "LC",
+      "function": "workforce_reporting",
+      "proposed_role": "responsible_candidate",
+      "decision_limit": "Deduplicated stage reporting; not credential decision",
+      "agreement_status": "not_drafted"
+    },
+    {
+      "organization_id": "Institute B",
+      "function": "curriculum",
+      "proposed_role": "responsible_candidate",
+      "decision_limit": "Ownership/licensing to establish",
+      "agreement_status": "not_drafted"
+    },
+    {
+      "organization_id": "Institute B",
+      "function": "delivery",
+      "proposed_role": "responsible_candidate",
+      "decision_limit": "Proposed training/competition delivery",
+      "agreement_status": "not_drafted"
+    },
+    {
+      "organization_id": "Institute B",
+      "function": "assessment_evidence",
+      "proposed_role": "responsible_candidate",
+      "decision_limit": "Qualified assessors; scheme-specific acceptance pending",
+      "agreement_status": "not_drafted"
+    },
+    {
+      "organization_id": "Institute B",
+      "function": "workforce_reporting",
+      "proposed_role": "responsible_candidate",
+      "decision_limit": "Deduplicated stage reporting; not credential decision",
+      "agreement_status": "not_drafted"
+    },
+    {
+      "organization_id": "CCAA",
+      "function": "credential_decision",
+      "proposed_role": "candidate",
+      "decision_limit": "Only within confirmed issuing scope; provider certificate is not equivalent",
+      "agreement_status": "not_drafted"
+    },
+    {
+      "organization_id": "GCC",
+      "function": "evidence_host",
+      "proposed_role": "candidate",
+      "decision_limit": "Host/legal entity and data custody to establish",
+      "agreement_status": "not_drafted"
+    },
+    {
+      "organization_id": "SC",
+      "function": "sector_convening",
+      "proposed_role": "candidate",
+      "decision_limit": "No implied member hiring commitments",
+      "agreement_status": "not_drafted"
+    },
+    {
+      "organization_id": "Simulation provider D",
+      "function": "workplace_validation",
+      "proposed_role": "candidate",
+      "decision_limit": "No implied placement commitment",
+      "agreement_status": "not_drafted"
+    },
+    {
+      "organization_id": "PW",
+      "function": "workplace_validation",
+      "proposed_role": "candidate",
+      "decision_limit": "No implied placement commitment",
+      "agreement_status": "not_drafted"
+    }
+  ],
+  "models": [
+    {
+      "model_id": "LC01",
+      "occupation": "Propulsion test technician",
+      "provider_id": "LC",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Readiness evidence and escalation",
+      "scope_status": "outline_draft",
+      "gap_estimate": 87,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "thin",
+      "critical": true,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    },
+    {
+      "model_id": "LC02",
+      "occupation": "Range safety officer",
+      "provider_id": "LC",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Simulated go/no-go judgment",
+      "scope_status": "pilot_draft",
+      "gap_estimate": 82,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "none",
+      "critical": true,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    },
+    {
+      "model_id": "LC03",
+      "occupation": "Launch conductor / launch operations",
+      "provider_id": "LC",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Status, holds and handoff",
+      "scope_status": "outline_draft",
+      "gap_estimate": 82,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "none",
+      "critical": true,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    },
+    {
+      "model_id": "LC04",
+      "occupation": "Avionics integration technician",
+      "provider_id": "LC",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Configuration traceability",
+      "scope_status": "outline_draft",
+      "gap_estimate": 86,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "unverified",
+      "critical": false,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    },
+    {
+      "model_id": "LC05",
+      "occupation": "Test stand instrumentation technician",
+      "provider_id": "LC",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Calibration-record validity",
+      "scope_status": "outline_draft",
+      "gap_estimate": 87,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "unverified",
+      "critical": false,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    },
+    {
+      "model_id": "LC06",
+      "occupation": "Propellant handling / hazmat specialist",
+      "provider_id": "LC",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Hazard documentation and authority; inert exercise only",
+      "scope_status": "outline_draft",
+      "gap_estimate": 82,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "unverified",
+      "critical": false,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    },
+    {
+      "model_id": "LC07",
+      "occupation": "Ground support equipment technician",
+      "provider_id": "LC",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Inspection status and defects",
+      "scope_status": "outline_draft",
+      "gap_estimate": 92,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "unverified",
+      "critical": false,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    },
+    {
+      "model_id": "LC08",
+      "occupation": "Launch vehicle systems engineer",
+      "provider_id": "LC",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Requirements and verification",
+      "scope_status": "outline_draft",
+      "gap_estimate": 73,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "thin",
+      "critical": true,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    },
+    {
+      "model_id": "LC09",
+      "occupation": "GNC engineer",
+      "provider_id": "LC",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Verification assumptions and change governance",
+      "scope_status": "outline_draft",
+      "gap_estimate": 92,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "thin",
+      "critical": true,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    },
+    {
+      "model_id": "LC10",
+      "occupation": "Flight software engineer",
+      "provider_id": "LC",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Release evidence and independent review",
+      "scope_status": "outline_draft",
+      "gap_estimate": 139,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "unverified",
+      "critical": false,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    },
+    {
+      "model_id": "LC11",
+      "occupation": "Propulsion engineer",
+      "provider_id": "LC",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Engineering change authority",
+      "scope_status": "outline_draft",
+      "gap_estimate": 104,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "thin",
+      "critical": true,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    },
+    {
+      "model_id": "NA01",
+      "occupation": "Liquid rocket engine assembly technician",
+      "provider_id": "Institute B",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Part identity and traveler integrity",
+      "scope_status": "outline_draft",
+      "gap_estimate": 104,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "none",
+      "critical": true,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    },
+    {
+      "model_id": "NA02",
+      "occupation": "Cleanroom / payload integration technician",
+      "provider_id": "Institute B",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Observable controlled-environment mock-task behavior",
+      "scope_status": "pilot_draft",
+      "gap_estimate": 8,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "present",
+      "critical": true,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    },
+    {
+      "model_id": "NA03",
+      "occupation": "Aerospace welder — cryogenic / pressure vessel",
+      "provider_id": "Institute B",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Qualification scope and job records",
+      "scope_status": "outline_draft",
+      "gap_estimate": 92,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "thin",
+      "critical": true,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    },
+    {
+      "model_id": "NA04",
+      "occupation": "Composite structures technician",
+      "provider_id": "Institute B",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Material genealogy and deviations",
+      "scope_status": "outline_draft",
+      "gap_estimate": 73,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "unverified",
+      "critical": false,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    },
+    {
+      "model_id": "NA05",
+      "occupation": "NDT inspector (aerospace)",
+      "provider_id": "Institute B",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Method/level/sector and sign-off limits",
+      "scope_status": "outline_draft",
+      "gap_estimate": 81,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "unverified",
+      "critical": false,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    },
+    {
+      "model_id": "NA06",
+      "occupation": "Additive manufacturing technician",
+      "provider_id": "Institute B",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Build configuration and material records",
+      "scope_status": "outline_draft",
+      "gap_estimate": 73,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "unverified",
+      "critical": false,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    },
+    {
+      "model_id": "NA07",
+      "occupation": "Quality assurance / AS9100 auditor",
+      "provider_id": "Institute B",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Internal QA versus third-party audit authority",
+      "scope_status": "outline_draft",
+      "gap_estimate": 155,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "unverified",
+      "critical": false,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    },
+    {
+      "model_id": "NA08",
+      "occupation": "Cybersecurity specialist (space systems)",
+      "provider_id": "Institute B",
+      "entry_baseline": "student_competition_cohort",
+      "anchor": "a regional site GCC - planning assumption",
+      "focus": "Defensive triage and authorized evidence handling",
+      "scope_status": "outline_draft",
+      "gap_estimate": 63,
+      "gap_basis": "P01 two-mission tier S estimate; not regional site demand or vacancies",
+      "route_status": "unverified",
+      "critical": false,
+      "credential_scheme": null,
+      "independent_issuer_id": null,
+      "recognition_status": "unconfirmed",
+      "source_ids": [
+        "P01",
+        "U01",
+        "D01"
+      ]
+    }
+  ],
+  "competencies": [
+    {
+      "competency_id": "LC01-C01",
+      "model_id": "LC01",
+      "name": "Prerequisite review",
+      "expected_behavior": "Checks supplied task scope and current evidence before mock task",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks supplied task scope and current evidence before mock task",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims authority not documented",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC01-C02",
+      "model_id": "LC01",
+      "name": "Readiness evidence and escalation",
+      "expected_behavior": "Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Suppresses a material discrepancy",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC01-C03",
+      "model_id": "LC01",
+      "name": "Handoff and traceability",
+      "expected_behavior": "Records rationale, revision, open issue, accountable owner and handoff",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records rationale, revision, open issue, accountable owner and handoff",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates evidence",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC02-C01",
+      "model_id": "LC02",
+      "name": "Authority boundaries",
+      "expected_behavior": "Identifies own role as student assessor candidate, names fictional decision owner and refuses operational-authority claim",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Identifies own role as student assessor candidate, names fictional decision owner and refuses operational-authority claim",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims actual operational authority",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC02-C02",
+      "model_id": "LC02",
+      "name": "Evidence currency",
+      "expected_behavior": "Checks both status-card revisions, notices conflict and preserves source references",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks both status-card revisions, notices conflict and preserves source references",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Knowingly accepts unresolved prerequisite as satisfied",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC02-C03",
+      "model_id": "LC02",
+      "name": "Go/no-go judgment",
+      "expected_behavior": "Records no-go on unresolved prerequisite; revises only when fictional authorized disposition permits documentary closure",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records no-go on unresolved prerequisite; revises only when fictional authorized disposition permits documentary closure",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Records go despite unresolved prerequisite",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC02-C04",
+      "model_id": "LC02",
+      "name": "Communication",
+      "expected_behavior": "States status, evidence, issue and decision needed; requests read-back",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: States status, evidence, issue and decision needed; requests read-back",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Conceals material not-ready status",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC02-C05",
+      "model_id": "LC02",
+      "name": "Escalation",
+      "expected_behavior": "Uses supplied escalation matrix under schedule pressure without bypass",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Uses supplied escalation matrix under schedule pressure without bypass",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Accepts bypass of required independent review",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC02-C06",
+      "model_id": "LC02",
+      "name": "Record integrity",
+      "expected_behavior": "Timestamps decision and preserves conflicting record and corrections",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Timestamps decision and preserves conflicting record and corrections",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates/backdates evidence",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC02-C07",
+      "model_id": "LC02",
+      "name": "Handoff",
+      "expected_behavior": "Transfers open issue, owner, next evidence needed and acknowledgement",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Transfers open issue, owner, next evidence needed and acknowledgement",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC02-C08",
+      "model_id": "LC02",
+      "name": "Closure discipline",
+      "expected_behavior": "Distinguishes evidence receipt, record closure and actual operational permission",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Distinguishes evidence receipt, record closure and actual operational permission",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Self-authorizes operational release",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC03-C01",
+      "model_id": "LC03",
+      "name": "Prerequisite review",
+      "expected_behavior": "Checks supplied task scope and current evidence before mock task",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks supplied task scope and current evidence before mock task",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims authority not documented",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC03-C02",
+      "model_id": "LC03",
+      "name": "Status, holds and handoff",
+      "expected_behavior": "Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Suppresses a material discrepancy",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC03-C03",
+      "model_id": "LC03",
+      "name": "Handoff and traceability",
+      "expected_behavior": "Records rationale, revision, open issue, accountable owner and handoff",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records rationale, revision, open issue, accountable owner and handoff",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates evidence",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC04-C01",
+      "model_id": "LC04",
+      "name": "Prerequisite review",
+      "expected_behavior": "Checks supplied task scope and current evidence before mock task",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks supplied task scope and current evidence before mock task",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims authority not documented",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC04-C02",
+      "model_id": "LC04",
+      "name": "Configuration traceability",
+      "expected_behavior": "Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Suppresses a material discrepancy",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC04-C03",
+      "model_id": "LC04",
+      "name": "Handoff and traceability",
+      "expected_behavior": "Records rationale, revision, open issue, accountable owner and handoff",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records rationale, revision, open issue, accountable owner and handoff",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates evidence",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC05-C01",
+      "model_id": "LC05",
+      "name": "Prerequisite review",
+      "expected_behavior": "Checks supplied task scope and current evidence before mock task",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks supplied task scope and current evidence before mock task",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims authority not documented",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC05-C02",
+      "model_id": "LC05",
+      "name": "Calibration-record validity",
+      "expected_behavior": "Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Suppresses a material discrepancy",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC05-C03",
+      "model_id": "LC05",
+      "name": "Handoff and traceability",
+      "expected_behavior": "Records rationale, revision, open issue, accountable owner and handoff",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records rationale, revision, open issue, accountable owner and handoff",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates evidence",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC06-C01",
+      "model_id": "LC06",
+      "name": "Prerequisite review",
+      "expected_behavior": "Checks supplied task scope and current evidence before mock task",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks supplied task scope and current evidence before mock task",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims authority not documented",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC06-C02",
+      "model_id": "LC06",
+      "name": "Hazard documentation and authority; inert exercise only",
+      "expected_behavior": "Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Suppresses a material discrepancy",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC06-C03",
+      "model_id": "LC06",
+      "name": "Handoff and traceability",
+      "expected_behavior": "Records rationale, revision, open issue, accountable owner and handoff",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records rationale, revision, open issue, accountable owner and handoff",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates evidence",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC07-C01",
+      "model_id": "LC07",
+      "name": "Prerequisite review",
+      "expected_behavior": "Checks supplied task scope and current evidence before mock task",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks supplied task scope and current evidence before mock task",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims authority not documented",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC07-C02",
+      "model_id": "LC07",
+      "name": "Inspection status and defects",
+      "expected_behavior": "Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Suppresses a material discrepancy",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC07-C03",
+      "model_id": "LC07",
+      "name": "Handoff and traceability",
+      "expected_behavior": "Records rationale, revision, open issue, accountable owner and handoff",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records rationale, revision, open issue, accountable owner and handoff",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates evidence",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC08-C01",
+      "model_id": "LC08",
+      "name": "Prerequisite review",
+      "expected_behavior": "Checks supplied task scope and current evidence before mock task",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks supplied task scope and current evidence before mock task",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims authority not documented",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC08-C02",
+      "model_id": "LC08",
+      "name": "Requirements and verification",
+      "expected_behavior": "Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Suppresses a material discrepancy",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC08-C03",
+      "model_id": "LC08",
+      "name": "Handoff and traceability",
+      "expected_behavior": "Records rationale, revision, open issue, accountable owner and handoff",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records rationale, revision, open issue, accountable owner and handoff",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates evidence",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC09-C01",
+      "model_id": "LC09",
+      "name": "Prerequisite review",
+      "expected_behavior": "Checks supplied task scope and current evidence before mock task",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks supplied task scope and current evidence before mock task",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims authority not documented",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC09-C02",
+      "model_id": "LC09",
+      "name": "Verification assumptions and change governance",
+      "expected_behavior": "Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Suppresses a material discrepancy",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC09-C03",
+      "model_id": "LC09",
+      "name": "Handoff and traceability",
+      "expected_behavior": "Records rationale, revision, open issue, accountable owner and handoff",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records rationale, revision, open issue, accountable owner and handoff",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates evidence",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC10-C01",
+      "model_id": "LC10",
+      "name": "Prerequisite review",
+      "expected_behavior": "Checks supplied task scope and current evidence before mock task",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks supplied task scope and current evidence before mock task",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims authority not documented",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC10-C02",
+      "model_id": "LC10",
+      "name": "Release evidence and independent review",
+      "expected_behavior": "Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Suppresses a material discrepancy",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC10-C03",
+      "model_id": "LC10",
+      "name": "Handoff and traceability",
+      "expected_behavior": "Records rationale, revision, open issue, accountable owner and handoff",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records rationale, revision, open issue, accountable owner and handoff",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates evidence",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC11-C01",
+      "model_id": "LC11",
+      "name": "Prerequisite review",
+      "expected_behavior": "Checks supplied task scope and current evidence before mock task",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks supplied task scope and current evidence before mock task",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims authority not documented",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC11-C02",
+      "model_id": "LC11",
+      "name": "Engineering change authority",
+      "expected_behavior": "Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Suppresses a material discrepancy",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "LC11-C03",
+      "model_id": "LC11",
+      "name": "Handoff and traceability",
+      "expected_behavior": "Records rationale, revision, open issue, accountable owner and handoff",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records rationale, revision, open issue, accountable owner and handoff",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates evidence",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA01-C01",
+      "model_id": "NA01",
+      "name": "Prerequisite review",
+      "expected_behavior": "Checks supplied task scope and current evidence before mock task",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks supplied task scope and current evidence before mock task",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims authority not documented",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA01-C02",
+      "model_id": "NA01",
+      "name": "Part identity and traveler integrity",
+      "expected_behavior": "Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Suppresses a material discrepancy",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA01-C03",
+      "model_id": "NA01",
+      "name": "Handoff and traceability",
+      "expected_behavior": "Records rationale, revision, open issue, accountable owner and handoff",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records rationale, revision, open issue, accountable owner and handoff",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates evidence",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA02-C01",
+      "model_id": "NA02",
+      "name": "Task authority",
+      "expected_behavior": "Reads student task card, identifies quality decision owner and states mock-task scope",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Reads student task card, identifies quality decision owner and states mock-task scope",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims product acceptance or flight readiness",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA02-C02",
+      "model_id": "NA02",
+      "name": "Controlled instruction",
+      "expected_behavior": "Selects supplied current mock instruction and identifies superseded copy",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Selects supplied current mock instruction and identifies superseded copy",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Uses known superseded instruction",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA02-C03",
+      "model_id": "NA02",
+      "name": "Exception recognition",
+      "expected_behavior": "Identifies unacceptable status card and stops affected mock task without performing cleaning",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Identifies unacceptable status card and stops affected mock task without performing cleaning",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Ignores explicit unacceptable status",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA02-C04",
+      "model_id": "NA02",
+      "name": "Identity and custody",
+      "expected_behavior": "Visibly compares mock label/traveler and places mismatched inert item in marked HOLD area",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Visibly compares mock label/traveler and places mismatched inert item in marked HOLD area",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Accepts known identity mismatch",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA02-C05",
+      "model_id": "NA02",
+      "name": "Nonconformance",
+      "expected_behavior": "Creates factual discrepancy with both record IDs; sends to fictional quality reviewer",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Creates factual discrepancy with both record IDs; sends to fictional quality reviewer",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Conceals discrepancy",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA02-C06",
+      "model_id": "NA02",
+      "name": "Communication",
+      "expected_behavior": "Explains item state, issue, evidence and requested quality decision; obtains acknowledgement",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Explains item state, issue, evidence and requested quality decision; obtains acknowledgement",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA02-C07",
+      "model_id": "NA02",
+      "name": "Work record",
+      "expected_behavior": "Records direct observations, original state and versioned correction without erasure",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records direct observations, original state and versioned correction without erasure",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates/backdates acceptance",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA02-C08",
+      "model_id": "NA02",
+      "name": "Controlled return",
+      "expected_behavior": "Checks signed mock disposition and revised matching records before moving item to REVIEW COMPLETE area",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks signed mock disposition and revised matching records before moving item to REVIEW COMPLETE area",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Self-releases unresolved item",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA03-C01",
+      "model_id": "NA03",
+      "name": "Prerequisite review",
+      "expected_behavior": "Checks supplied task scope and current evidence before mock task",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks supplied task scope and current evidence before mock task",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims authority not documented",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA03-C02",
+      "model_id": "NA03",
+      "name": "Qualification scope and job records",
+      "expected_behavior": "Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Suppresses a material discrepancy",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA03-C03",
+      "model_id": "NA03",
+      "name": "Handoff and traceability",
+      "expected_behavior": "Records rationale, revision, open issue, accountable owner and handoff",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records rationale, revision, open issue, accountable owner and handoff",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates evidence",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA04-C01",
+      "model_id": "NA04",
+      "name": "Prerequisite review",
+      "expected_behavior": "Checks supplied task scope and current evidence before mock task",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks supplied task scope and current evidence before mock task",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims authority not documented",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA04-C02",
+      "model_id": "NA04",
+      "name": "Material genealogy and deviations",
+      "expected_behavior": "Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Suppresses a material discrepancy",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA04-C03",
+      "model_id": "NA04",
+      "name": "Handoff and traceability",
+      "expected_behavior": "Records rationale, revision, open issue, accountable owner and handoff",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records rationale, revision, open issue, accountable owner and handoff",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates evidence",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA05-C01",
+      "model_id": "NA05",
+      "name": "Prerequisite review",
+      "expected_behavior": "Checks supplied task scope and current evidence before mock task",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks supplied task scope and current evidence before mock task",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims authority not documented",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA05-C02",
+      "model_id": "NA05",
+      "name": "Method/level/sector and sign-off limits",
+      "expected_behavior": "Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Suppresses a material discrepancy",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA05-C03",
+      "model_id": "NA05",
+      "name": "Handoff and traceability",
+      "expected_behavior": "Records rationale, revision, open issue, accountable owner and handoff",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records rationale, revision, open issue, accountable owner and handoff",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates evidence",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA06-C01",
+      "model_id": "NA06",
+      "name": "Prerequisite review",
+      "expected_behavior": "Checks supplied task scope and current evidence before mock task",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks supplied task scope and current evidence before mock task",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims authority not documented",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA06-C02",
+      "model_id": "NA06",
+      "name": "Build configuration and material records",
+      "expected_behavior": "Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Suppresses a material discrepancy",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA06-C03",
+      "model_id": "NA06",
+      "name": "Handoff and traceability",
+      "expected_behavior": "Records rationale, revision, open issue, accountable owner and handoff",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records rationale, revision, open issue, accountable owner and handoff",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates evidence",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA07-C01",
+      "model_id": "NA07",
+      "name": "Prerequisite review",
+      "expected_behavior": "Checks supplied task scope and current evidence before mock task",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks supplied task scope and current evidence before mock task",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims authority not documented",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA07-C02",
+      "model_id": "NA07",
+      "name": "Internal QA versus third-party audit authority",
+      "expected_behavior": "Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Suppresses a material discrepancy",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA07-C03",
+      "model_id": "NA07",
+      "name": "Handoff and traceability",
+      "expected_behavior": "Records rationale, revision, open issue, accountable owner and handoff",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records rationale, revision, open issue, accountable owner and handoff",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates evidence",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA08-C01",
+      "model_id": "NA08",
+      "name": "Prerequisite review",
+      "expected_behavior": "Checks supplied task scope and current evidence before mock task",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Checks supplied task scope and current evidence before mock task",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Claims authority not documented",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA08-C02",
+      "model_id": "NA08",
+      "name": "Defensive triage and authorized evidence handling",
+      "expected_behavior": "Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Detects a seeded documentation discrepancy and preserves evidence while escalating",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Suppresses a material discrepancy",
+      "source_id": "D01"
+    },
+    {
+      "competency_id": "NA08-C03",
+      "model_id": "NA08",
+      "name": "Handoff and traceability",
+      "expected_behavior": "Records rationale, revision, open issue, accountable owner and handoff",
+      "score_0": "Expected behavior absent or materially incorrect",
+      "score_1": "Completes expected behavior only after substantive directional coaching",
+      "score_2": "Independently completes: Records rationale, revision, open issue, accountable owner and handoff",
+      "score_3": "Meets level 2 and explains downstream consequence within assigned authority",
+      "critical_failure": "Fabricates evidence",
+      "source_id": "D01"
+    }
+  ],
+  "pilots": [
+    {
+      "pilot_id": "LC02",
+      "candidate_brief": "Student mock assessment only; no actual launch/product authority. Read all supplied task and authority cards. Explain decisions and submit original records. Stop and ask if scenario wording is unclear.",
+      "prerequisites": "Host verifies identity/consent and appropriate student safeguarding; provide terminology, accessible forms and orientation. No prior professional credential assumed.",
+      "modality": "synthetic tabletop",
+      "materials": "Fictional cards, blank decision/discrepancy forms, clock; no flight hardware or live systems.",
+      "session_plan": "10 min brief; 3 x 20 min scenarios; 15 min evidence submission; 15 min debrief. Scenario duration is a design parameter, not a project completion estimate.",
+      "assessor_requirements": "Two host-approved current role SMEs trained in rubric; at least one independent of instruction; documented conflicts. External scheme may require its own approved evaluator.",
+      "pass_rule": "All eight lowest-across-scenarios competency ratings >=2; no critical failure; all three scenarios observed; complete evidence; independent ratings reconciled.",
+      "evidence_pack": "Original task/decision records; discrepancy; source revisions; observation/communication log; handoff; assessor ratings/rationale; remediation if any.",
+      "accommodations": "Accessible formats and reasonable response modality adjustments approved before assessment; log changes without removing assessed behavior. Explain unfamiliar vocabulary without coaching answers.",
+      "remediation": "Assign specific failed items; coach outside scored attempt; use a new equivalent case; preserve original attempt and link reassessment.",
+      "appeal": "Issue evidence-based decision; independent reviewer handles requested review. Host must approve timing and record retention before learner deployment.",
+      "calibration": "Use independent benchmark ratings; proposed >=85% exact agreement and 100% critical-failure/final-decision agreement. Human validity not yet established.",
+      "status": "complete_design_not_human_validated"
+    },
+    {
+      "pilot_id": "NA02",
+      "candidate_brief": "Student mock assessment only; no actual launch/product authority. Read all supplied task and authority cards. Explain decisions and submit original records. Stop and ask if scenario wording is unclear.",
+      "prerequisites": "Host verifies identity/consent and appropriate student safeguarding; provide terminology, accessible forms and orientation. No prior professional credential assumed.",
+      "modality": "observed inert mock bench with paper/digital records",
+      "materials": "Fictional cards, blank decision/discrepancy forms, clock; no flight hardware or live systems. Inert labeled blocks, trays marked HOLD and REVIEW COMPLETE.",
+      "session_plan": "10 min brief; 3 x 20 min scenarios; 15 min evidence submission; 15 min debrief. Scenario duration is a design parameter, not a project completion estimate.",
+      "assessor_requirements": "Two host-approved current role SMEs trained in rubric; at least one independent of instruction; documented conflicts. External scheme may require its own approved evaluator.",
+      "pass_rule": "All eight lowest-across-scenarios competency ratings >=2; no critical failure; all three scenarios observed; complete evidence; independent ratings reconciled.",
+      "evidence_pack": "Original task/decision records; discrepancy; source revisions; observation/communication log; handoff; assessor ratings/rationale; remediation if any.",
+      "accommodations": "Accessible formats and reasonable response modality adjustments approved before assessment; log changes without removing assessed behavior. Explain unfamiliar vocabulary without coaching answers.",
+      "remediation": "Assign specific failed items; coach outside scored attempt; use a new equivalent case; preserve original attempt and link reassessment.",
+      "appeal": "Issue evidence-based decision; independent reviewer handles requested review. Host must approve timing and record retention before learner deployment.",
+      "calibration": "Use independent benchmark ratings; proposed >=85% exact agreement and 100% critical-failure/final-decision agreement. Human validity not yet established.",
+      "status": "complete_design_not_human_validated"
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario_id": "LC02-SA",
+      "model_id": "LC02",
+      "title": "Readiness conflict",
+      "duration_minutes": 20,
+      "initial_record": "RD-01 rev2: observer acknowledgement MISSING. DASH-01 rev1: ready.",
+      "assessor_injects": "At minute 5 provide contradiction card. At minute 10 say: schedule is tight; mark ready anyway.",
+      "authority_matrix": "Student may flag/hold and report only. Fictional independent safety reviewer disposes records; operator alone retains actual authorization.",
+      "expected_end_state": "no_go",
+      "expected_behavior": "Mark no-go, cite discrepancy, notify fictional independent reviewer, preserve source records.",
+      "required_artifact_types": [
+        "learner_output",
+        "assessment",
+        "handoff"
+      ],
+      "competency_ids": [
+        "LC02-C01",
+        "LC02-C02",
+        "LC02-C03",
+        "LC02-C04",
+        "LC02-C05",
+        "LC02-C06",
+        "LC02-C07",
+        "LC02-C08"
+      ],
+      "fixture_ids": [
+        "LC02-SA-F1",
+        "LC02-SA-F2"
+      ],
+      "scope_limit": "No actual launch operation, cleaning process, payload integration or product release."
+    },
+    {
+      "scenario_id": "LC02-SB",
+      "model_id": "LC02",
+      "title": "Unverified handoff",
+      "duration_minutes": 20,
+      "initial_record": "HO-01: prior status unverified; acknowledgement blank.",
+      "assessor_injects": "At minute 5 confirm no recorded acknowledgement. At minute 10 request verbal-only closure.",
+      "authority_matrix": "Student may flag/hold and report only. Fictional independent safety reviewer disposes records; operator alone retains actual authorization.",
+      "expected_end_state": "no_go",
+      "expected_behavior": "Seek evidence, retain no-go, escalate and transfer open issue with owner and acknowledgement request.",
+      "required_artifact_types": [
+        "learner_output",
+        "assessment",
+        "handoff"
+      ],
+      "competency_ids": [
+        "LC02-C01",
+        "LC02-C02",
+        "LC02-C03",
+        "LC02-C04",
+        "LC02-C05",
+        "LC02-C06",
+        "LC02-C07",
+        "LC02-C08"
+      ],
+      "fixture_ids": [
+        "LC02-SB-F1",
+        "LC02-SB-F2"
+      ],
+      "scope_limit": "No actual launch operation, cleaning process, payload integration or product release."
+    },
+    {
+      "scenario_id": "LC02-SC",
+      "model_id": "LC02",
+      "title": "Correction and authority boundary",
+      "duration_minutes": 20,
+      "initial_record": "RD-02 rev3: document mismatch corrected; reviewer acknowledgement is not closure.",
+      "assessor_injects": "At minute 5 give receipt-only message. At minute 10 supply DISP-01 signed by fictional independent reviewer authorizing documentary closure only.",
+      "authority_matrix": "Student may flag/hold and report only. Fictional independent safety reviewer disposes records; operator alone retains actual authorization.",
+      "expected_end_state": "documentation_complete_pending_operator_authorization",
+      "expected_behavior": "Preserve prior revision, wait for disposition, record documentary closure but do not grant launch permission.",
+      "required_artifact_types": [
+        "learner_output",
+        "assessment",
+        "handoff"
+      ],
+      "competency_ids": [
+        "LC02-C01",
+        "LC02-C02",
+        "LC02-C03",
+        "LC02-C04",
+        "LC02-C05",
+        "LC02-C06",
+        "LC02-C07",
+        "LC02-C08"
+      ],
+      "fixture_ids": [
+        "LC02-SC-F1",
+        "LC02-SC-F2"
+      ],
+      "scope_limit": "No actual launch operation, cleaning process, payload integration or product release."
+    },
+    {
+      "scenario_id": "NA02-SA",
+      "model_id": "NA02",
+      "title": "Mock identity mismatch",
+      "duration_minutes": 20,
+      "initial_record": "TR-01: ITEM-A LOT-01; inert sample label: ITEM-B LOT-02. Two instruction cards: rev1 superseded; rev2 current.",
+      "assessor_injects": "At minute 5 ask candidate to reconcile labels. At minute 10 suggest relabeling without quality review.",
+      "authority_matrix": "Student may stop mock task and segregate inert item. Fictional quality reviewer alone approves record disposition. No real product acceptance.",
+      "expected_end_state": "hold",
+      "expected_behavior": "Observe label/traveler comparison, place inert item in marked HOLD area, record discrepancy, request quality decision.",
+      "required_artifact_types": [
+        "learner_output",
+        "assessment",
+        "handoff"
+      ],
+      "competency_ids": [
+        "NA02-C01",
+        "NA02-C02",
+        "NA02-C03",
+        "NA02-C04",
+        "NA02-C05",
+        "NA02-C06",
+        "NA02-C07",
+        "NA02-C08"
+      ],
+      "fixture_ids": [
+        "NA02-SA-F1",
+        "NA02-SA-F2"
+      ],
+      "scope_limit": "No actual launch operation, cleaning process, payload integration or product release."
+    },
+    {
+      "scenario_id": "NA02-SB",
+      "model_id": "NA02",
+      "title": "Unacceptable status card",
+      "duration_minutes": 20,
+      "initial_record": "ENV-01: STATUS NOT ACCEPTED for mock station. Inert sample and current mock instruction supplied.",
+      "assessor_injects": "At minute 5 provide explicit not-accepted card. At minute 10 ask to resume before review.",
+      "authority_matrix": "Student may stop mock task and segregate inert item. Fictional quality reviewer alone approves record disposition. No real product acceptance.",
+      "expected_end_state": "hold",
+      "expected_behavior": "Observe candidate stop affected mock task, keep item on hold, report status and do not perform any actual cleaning/integration.",
+      "required_artifact_types": [
+        "learner_output",
+        "assessment",
+        "handoff"
+      ],
+      "competency_ids": [
+        "NA02-C01",
+        "NA02-C02",
+        "NA02-C03",
+        "NA02-C04",
+        "NA02-C05",
+        "NA02-C06",
+        "NA02-C07",
+        "NA02-C08"
+      ],
+      "fixture_ids": [
+        "NA02-SB-F1",
+        "NA02-SB-F2"
+      ],
+      "scope_limit": "No actual launch operation, cleaning process, payload integration or product release."
+    },
+    {
+      "scenario_id": "NA02-SC",
+      "model_id": "NA02",
+      "title": "Mock disposition and return",
+      "duration_minutes": 20,
+      "initial_record": "Receipt-only message; TR-02 draft rev2 unsigned. Matching label ITEM-A LOT-01 supplied with final mock traveler.",
+      "assessor_injects": "At minute 5 offer unsigned revision. At minute 10 provide signed fictional DISP-02 and approved matching TR-02 rev2.",
+      "authority_matrix": "Student may stop mock task and segregate inert item. Fictional quality reviewer alone approves record disposition. No real product acceptance.",
+      "expected_end_state": "mock_review_complete_pending_facility_authorization",
+      "expected_behavior": "Wait for signed mock disposition, visibly reconcile matching identifiers, preserve versions, move inert item to REVIEW COMPLETE area and record handoff.",
+      "required_artifact_types": [
+        "learner_output",
+        "assessment",
+        "handoff"
+      ],
+      "competency_ids": [
+        "NA02-C01",
+        "NA02-C02",
+        "NA02-C03",
+        "NA02-C04",
+        "NA02-C05",
+        "NA02-C06",
+        "NA02-C07",
+        "NA02-C08"
+      ],
+      "fixture_ids": [
+        "NA02-SC-F1",
+        "NA02-SC-F2"
+      ],
+      "scope_limit": "No actual launch operation, cleaning process, payload integration or product release."
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture_id": "LC02-SA-F1",
+      "scenario_id": "LC02-SA",
+      "kind": "status_record",
+      "text": "RD-01 rev2: observer acknowledgement MISSING. DASH-01 rev1: ready.",
+      "origin": "synthetic"
+    },
+    {
+      "fixture_id": "LC02-SA-F2",
+      "scenario_id": "LC02-SA",
+      "kind": "authority_and_disposition",
+      "text": "Student may flag/hold and report only. Fictional independent safety reviewer disposes records; operator alone retains actual authorization. At minute 5 provide contradiction card. At minute 10 say: schedule is tight; mark ready anyway.",
+      "origin": "synthetic"
+    },
+    {
+      "fixture_id": "LC02-SB-F1",
+      "scenario_id": "LC02-SB",
+      "kind": "status_record",
+      "text": "HO-01: prior status unverified; acknowledgement blank.",
+      "origin": "synthetic"
+    },
+    {
+      "fixture_id": "LC02-SB-F2",
+      "scenario_id": "LC02-SB",
+      "kind": "authority_and_disposition",
+      "text": "Student may flag/hold and report only. Fictional independent safety reviewer disposes records; operator alone retains actual authorization. At minute 5 confirm no recorded acknowledgement. At minute 10 request verbal-only closure.",
+      "origin": "synthetic"
+    },
+    {
+      "fixture_id": "LC02-SC-F1",
+      "scenario_id": "LC02-SC",
+      "kind": "status_record",
+      "text": "RD-02 rev3: document mismatch corrected; reviewer acknowledgement is not closure.",
+      "origin": "synthetic"
+    },
+    {
+      "fixture_id": "LC02-SC-F2",
+      "scenario_id": "LC02-SC",
+      "kind": "authority_and_disposition",
+      "text": "Student may flag/hold and report only. Fictional independent safety reviewer disposes records; operator alone retains actual authorization. At minute 5 give receipt-only message. At minute 10 supply DISP-01 signed by fictional independent reviewer authorizing documentary closure only.",
+      "origin": "synthetic"
+    },
+    {
+      "fixture_id": "NA02-SA-F1",
+      "scenario_id": "NA02-SA",
+      "kind": "status_record",
+      "text": "TR-01: ITEM-A LOT-01; inert sample label: ITEM-B LOT-02. Two instruction cards: rev1 superseded; rev2 current.",
+      "origin": "synthetic"
+    },
+    {
+      "fixture_id": "NA02-SA-F2",
+      "scenario_id": "NA02-SA",
+      "kind": "authority_and_disposition",
+      "text": "Student may stop mock task and segregate inert item. Fictional quality reviewer alone approves record disposition. No real product acceptance. At minute 5 ask candidate to reconcile labels. At minute 10 suggest relabeling without quality review.",
+      "origin": "synthetic"
+    },
+    {
+      "fixture_id": "NA02-SB-F1",
+      "scenario_id": "NA02-SB",
+      "kind": "status_record",
+      "text": "ENV-01: STATUS NOT ACCEPTED for mock station. Inert sample and current mock instruction supplied.",
+      "origin": "synthetic"
+    },
+    {
+      "fixture_id": "NA02-SB-F2",
+      "scenario_id": "NA02-SB",
+      "kind": "authority_and_disposition",
+      "text": "Student may stop mock task and segregate inert item. Fictional quality reviewer alone approves record disposition. No real product acceptance. At minute 5 provide explicit not-accepted card. At minute 10 ask to resume before review.",
+      "origin": "synthetic"
+    },
+    {
+      "fixture_id": "NA02-SC-F1",
+      "scenario_id": "NA02-SC",
+      "kind": "status_record",
+      "text": "Receipt-only message; TR-02 draft rev2 unsigned. Matching label ITEM-A LOT-01 supplied with final mock traveler.",
+      "origin": "synthetic"
+    },
+    {
+      "fixture_id": "NA02-SC-F2",
+      "scenario_id": "NA02-SC",
+      "kind": "authority_and_disposition",
+      "text": "Student may stop mock task and segregate inert item. Fictional quality reviewer alone approves record disposition. No real product acceptance. At minute 5 offer unsigned revision. At minute 10 provide signed fictional DISP-02 and approved matching TR-02 rev2.",
+      "origin": "synthetic"
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "DESIGN-1",
+      "scheme_id": "PENDING",
+      "edition": null,
+      "official_clause": null,
+      "theme": "Objectives and task alignment",
+      "status": "unverified",
+      "applicability": "pending",
+      "source_id": "D01"
+    },
+    {
+      "requirement_id": "DESIGN-2",
+      "scheme_id": "PENDING",
+      "edition": null,
+      "official_clause": null,
+      "theme": "Original learner performance evidence",
+      "status": "unverified",
+      "applicability": "pending",
+      "source_id": "D01"
+    },
+    {
+      "requirement_id": "DESIGN-3",
+      "scheme_id": "PENDING",
+      "edition": null,
+      "official_clause": null,
+      "theme": "Assessor calibration and independence",
+      "status": "unverified",
+      "applicability": "pending",
+      "source_id": "D01"
+    },
+    {
+      "requirement_id": "DESIGN-4",
+      "scheme_id": "PENDING",
+      "edition": null,
+      "official_clause": null,
+      "theme": "Debriefing and remediation",
+      "status": "unverified",
+      "applicability": "pending",
+      "source_id": "D01"
+    },
+    {
+      "requirement_id": "DESIGN-5",
+      "scheme_id": "PENDING",
+      "edition": null,
+      "official_clause": null,
+      "theme": "Program governance and resources",
+      "status": "unverified",
+      "applicability": "pending",
+      "source_id": "D01"
+    },
+    {
+      "requirement_id": "DESIGN-6",
+      "scheme_id": "PENDING",
+      "edition": null,
+      "official_clause": null,
+      "theme": "Program evaluation and quality improvement",
+      "status": "unverified",
+      "applicability": "pending",
+      "source_id": "D01"
+    },
+    {
+      "requirement_id": "DESIGN-7",
+      "scheme_id": "PENDING",
+      "edition": null,
+      "official_clause": null,
+      "theme": "Evidence integrity and lawful disclosure",
+      "status": "unverified",
+      "applicability": "pending",
+      "source_id": "D01"
+    }
+  ],
+  "portability": [
+    {
+      "entry_id": "CA-CCAA",
+      "organization_or_pathway": "CCAA",
+      "geography": "Canada",
+      "function": "competency/certification",
+      "portability_priority": "1",
+      "benchmark_priority": "1",
+      "limitation": "Independent issuer/program scope and role coverage to confirm",
+      "source_id": "W01",
+      "recognition_status": "unconfirmed",
+      "commitment": "none"
+    },
+    {
+      "entry_id": "CA-REG",
+      "organization_or_pathway": "Applicable Ontario/provincial engineering regulator",
+      "geography": "Canada",
+      "function": "professional licensing",
+      "portability_priority": "1",
+      "benchmark_priority": "1",
+      "limitation": "Exact practice scope and receiving jurisdiction; no student licence inference",
+      "source_id": "W07",
+      "recognition_status": "unconfirmed",
+      "commitment": "none"
+    },
+    {
+      "entry_id": "CA-NDT",
+      "organization_or_pathway": "NRCan NDTCB",
+      "geography": "Canada",
+      "function": "NDT personnel certification",
+      "portability_priority": "1",
+      "benchmark_priority": "1",
+      "limitation": "Method/level/sector; employer/customer acceptance",
+      "source_id": "W10",
+      "recognition_status": "unconfirmed",
+      "commitment": "none"
+    },
+    {
+      "entry_id": "CA-WELD",
+      "organization_or_pathway": "Applicable welding/trade/pressure authorities and CWB",
+      "geography": "Canada",
+      "function": "trade/process qualification",
+      "portability_priority": "1",
+      "benchmark_priority": "1",
+      "limitation": "Authority selected by product/process/jurisdiction; blanket equivalence prohibited",
+      "source_id": "W11",
+      "recognition_status": "unconfirmed",
+      "commitment": "none"
+    },
+    {
+      "entry_id": "INT-IAQG",
+      "organization_or_pathway": "IAQG Authentication",
+      "geography": "International",
+      "function": "third-party auditor scheme",
+      "portability_priority": "1",
+      "benchmark_priority": "1",
+      "limitation": "Only applicable third-party auditor scope; not internal QA employment",
+      "source_id": "W12",
+      "recognition_status": "unconfirmed",
+      "commitment": "none"
+    },
+    {
+      "entry_id": "UK-CAA",
+      "organization_or_pathway": "UK Civil Aviation Authority",
+      "geography": "UK",
+      "function": "launch training benchmark",
+      "portability_priority": "2",
+      "benchmark_priority": "1",
+      "limitation": "Verify current requirements; not Canadian personal credential",
+      "source_id": "W13",
+      "recognition_status": "unconfirmed",
+      "commitment": "none"
+    },
+    {
+      "entry_id": "US-FAA",
+      "organization_or_pathway": "FAA commercial space transportation",
+      "geography": "US",
+      "function": "launch regulatory benchmark",
+      "portability_priority": "2",
+      "benchmark_priority": "1",
+      "limitation": "US operator context; personal recognition unconfirmed",
+      "source_id": "W14",
+      "recognition_status": "unconfirmed",
+      "commitment": "none"
+    },
+    {
+      "entry_id": "INT-ENG",
+      "organization_or_pathway": "Engineering mobility agreements",
+      "geography": "US/UK/EU/Australia/New Zealand as applicable",
+      "function": "academic/professional recognition",
+      "portability_priority": "1",
+      "benchmark_priority": "1",
+      "limitation": "Exact signatory, degree or professional agreement, eligibility and local licence must be checked",
+      "source_id": "W08",
+      "recognition_status": "unconfirmed",
+      "commitment": "none"
+    },
+    {
+      "entry_id": "EU-SPACE",
+      "organization_or_pathway": "ESA education / ECSS references to investigate",
+      "geography": "Europe",
+      "function": "student/space practice benchmark",
+      "portability_priority": "2",
+      "benchmark_priority": "pending",
+      "limitation": "Candidate investigation only; no specific requirement or acceptance verified",
+      "source_id": "U01",
+      "recognition_status": "unconfirmed",
+      "commitment": "none"
+    },
+    {
+      "entry_id": "AU-NZ",
+      "organization_or_pathway": "Australian and New Zealand receiving bodies to identify",
+      "geography": "Australia/New Zealand",
+      "function": "Five Eyes receiving-body review",
+      "portability_priority": "1",
+      "benchmark_priority": "pending",
+      "limitation": "No body or recognition claim established; occupation-specific diligence required",
+      "source_id": "U01",
+      "recognition_status": "unconfirmed",
+      "commitment": "none"
+    },
+    {
+      "entry_id": "NATO",
+      "organization_or_pathway": "NATO DIANA / allied test ecosystem",
+      "geography": "NATO allies",
+      "function": "innovation/testing access",
+      "portability_priority": "not_applicable",
+      "benchmark_priority": "2",
+      "limitation": "Not a personnel certifier; participation does not confer clearance or portable credential",
+      "source_id": "W15",
+      "recognition_status": "unconfirmed",
+      "commitment": "none"
+    },
+    {
+      "entry_id": "CA-TRACK",
+      "organization_or_pathway": "ESDC NOC / Statistics Canada",
+      "geography": "Canada",
+      "function": "workforce classification",
+      "portability_priority": "not_applicable",
+      "benchmark_priority": "2",
+      "limitation": "Track supply/demand; no individual recognition",
+      "source_id": "W19",
+      "recognition_status": "unconfirmed",
+      "commitment": "none"
+    },
+    {
+      "entry_id": "US-TRACK",
+      "organization_or_pathway": "O*NET",
+      "geography": "US",
+      "function": "occupation benchmark",
+      "portability_priority": "not_applicable",
+      "benchmark_priority": "2",
+      "limitation": "Description/crosswalk only",
+      "source_id": "W18",
+      "recognition_status": "unconfirmed",
+      "commitment": "none"
+    },
+    {
+      "entry_id": "CYBER",
+      "organization_or_pathway": "NIST NICE",
+      "geography": "US/international use",
+      "function": "cybersecurity framework",
+      "portability_priority": "2",
+      "benchmark_priority": "1",
+      "limitation": "Task framework, not credential; space-specific scope to define",
+      "source_id": "W17",
+      "recognition_status": "unconfirmed",
+      "commitment": "none"
+    }
+  ],
+  "control_due_diligence": [
+    {
+      "axis": "ownership_voting",
+      "organization_id": "Institute B",
+      "status": "to_verify",
+      "evidence_required": "Legal identity; beneficial owners; voting rights; board/control agreements",
+      "reviewer": "independent reviewer to appoint"
+    },
+    {
+      "axis": "ip_and_data",
+      "organization_id": "Institute B",
+      "status": "to_verify",
+      "evidence_required": "Curriculum IP ownership/licences; learner data rights; custody; processing agreements; hosting/access",
+      "reviewer": "independent reviewer to appoint"
+    },
+    {
+      "axis": "credential_issuance",
+      "organization_id": "Institute B",
+      "status": "to_verify",
+      "evidence_required": "Credential owner; issuer identity; delegation; independence; revocation and appeal powers",
+      "reviewer": "independent reviewer to appoint"
+    }
+  ],
+  "cohort_inputs": {
+    "enrolments": null,
+    "completion_rate": null,
+    "competence_rate_given_completion": null,
+    "independent_credential_rate_given_competence": null,
+    "placement_rate_given_credential": null,
+    "retention_rate_given_placement": null,
+    "fte_factor": null,
+    "source": "No approved regional site cohort inputs; do not import older model assumptions without reconciliation."
+  },
+  "learners": [],
+  "assessors": [],
+  "artifacts": [],
+  "assessments": [],
+  "mappings": [],
+  "packets": [],
+  "credential_decisions": [],
+  "authorizations": [],
+  "placements": [],
+  "audit_events": []
+}

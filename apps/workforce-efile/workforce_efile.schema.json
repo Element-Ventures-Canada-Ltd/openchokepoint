@@ -1,0 +1,1413 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:openchokepoint:workforce-efile:0.3.0",
+  "title": "Student Cohort Workforce E-File Demonstrator",
+  "description": "Structural exchange contract; use companion validator for cross-record and decision controls.",
+  "type": "object",
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string"
+        },
+        "as_of": {
+          "type": "string"
+        },
+        "purpose": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "baseline": {
+          "type": "string"
+        },
+        "anchor": {
+          "type": "string"
+        },
+        "agreements": {
+          "type": "string"
+        },
+        "actual_learner_records": {
+          "type": "integer"
+        },
+        "runtime": {
+          "type": "object",
+          "properties": {
+            "python": {
+              "type": "string"
+            },
+            "openpyxl": {
+              "type": "string"
+            },
+            "jsonschema": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "python",
+            "openpyxl",
+            "jsonschema"
+          ],
+          "additionalProperties": false
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": false
+        }
+      },
+      "required": [
+        "version",
+        "as_of",
+        "purpose",
+        "status",
+        "baseline",
+        "anchor",
+        "agreements",
+        "actual_learner_records",
+        "runtime",
+        "limitations"
+      ],
+      "additionalProperties": false
+    },
+    "cohort_inputs": {
+      "type": "object",
+      "properties": {
+        "enrolments": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "completion_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "competence_rate_given_completion": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "independent_credential_rate_given_competence": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "placement_rate_given_credential": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "retention_rate_given_placement": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "fte_factor": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "enrolments",
+        "completion_rate",
+        "competence_rate_given_completion",
+        "independent_credential_rate_given_competence",
+        "placement_rate_given_credential",
+        "retention_rate_given_placement",
+        "fte_factor",
+        "source"
+      ],
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source_id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "string"
+          },
+          "as_of": {
+            "type": "string"
+          },
+          "limitation": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "source_id",
+          "title",
+          "locator",
+          "as_of",
+          "limitation"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "organizations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "organization_id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "commitment": {
+            "type": "string"
+          },
+          "source_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "organization_id",
+          "name",
+          "role",
+          "commitment",
+          "source_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "roles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "organization_id": {
+            "type": "string"
+          },
+          "function": {
+            "type": "string"
+          },
+          "proposed_role": {
+            "type": "string"
+          },
+          "decision_limit": {
+            "type": "string"
+          },
+          "agreement_status": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "organization_id",
+          "function",
+          "proposed_role",
+          "decision_limit",
+          "agreement_status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "models": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "model_id": {
+            "type": "string"
+          },
+          "occupation": {
+            "type": "string"
+          },
+          "provider_id": {
+            "type": "string"
+          },
+          "entry_baseline": {
+            "type": "string"
+          },
+          "anchor": {
+            "type": "string"
+          },
+          "focus": {
+            "type": "string"
+          },
+          "scope_status": {
+            "type": "string"
+          },
+          "gap_estimate": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "gap_basis": {
+            "type": "string"
+          },
+          "route_status": {
+            "type": "string"
+          },
+          "critical": {
+            "type": "boolean"
+          },
+          "credential_scheme": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "independent_issuer_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "recognition_status": {
+            "type": "string"
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": false
+          }
+        },
+        "required": [
+          "model_id",
+          "occupation",
+          "provider_id",
+          "entry_baseline",
+          "anchor",
+          "focus",
+          "scope_status",
+          "gap_estimate",
+          "gap_basis",
+          "route_status",
+          "critical",
+          "credential_scheme",
+          "independent_issuer_id",
+          "recognition_status",
+          "source_ids"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 19,
+      "maxItems": 19
+    },
+    "competencies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "competency_id": {
+            "type": "string"
+          },
+          "model_id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "expected_behavior": {
+            "type": "string"
+          },
+          "score_0": {
+            "type": "string"
+          },
+          "score_1": {
+            "type": "string"
+          },
+          "score_2": {
+            "type": "string"
+          },
+          "score_3": {
+            "type": "string"
+          },
+          "critical_failure": {
+            "type": "string"
+          },
+          "source_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "competency_id",
+          "model_id",
+          "name",
+          "expected_behavior",
+          "score_0",
+          "score_1",
+          "score_2",
+          "score_3",
+          "critical_failure",
+          "source_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "pilots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "pilot_id": {
+            "type": "string"
+          },
+          "candidate_brief": {
+            "type": "string"
+          },
+          "prerequisites": {
+            "type": "string"
+          },
+          "modality": {
+            "type": "string"
+          },
+          "materials": {
+            "type": "string"
+          },
+          "session_plan": {
+            "type": "string"
+          },
+          "assessor_requirements": {
+            "type": "string"
+          },
+          "pass_rule": {
+            "type": "string"
+          },
+          "evidence_pack": {
+            "type": "string"
+          },
+          "accommodations": {
+            "type": "string"
+          },
+          "remediation": {
+            "type": "string"
+          },
+          "appeal": {
+            "type": "string"
+          },
+          "calibration": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "pilot_id",
+          "candidate_brief",
+          "prerequisites",
+          "modality",
+          "materials",
+          "session_plan",
+          "assessor_requirements",
+          "pass_rule",
+          "evidence_pack",
+          "accommodations",
+          "remediation",
+          "appeal",
+          "calibration",
+          "status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "scenarios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "scenario_id": {
+            "type": "string"
+          },
+          "model_id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "duration_minutes": {
+            "type": "integer"
+          },
+          "initial_record": {
+            "type": "string"
+          },
+          "assessor_injects": {
+            "type": "string"
+          },
+          "authority_matrix": {
+            "type": "string"
+          },
+          "expected_end_state": {
+            "type": "string"
+          },
+          "expected_behavior": {
+            "type": "string"
+          },
+          "required_artifact_types": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": false
+          },
+          "competency_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": false
+          },
+          "fixture_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": false
+          },
+          "scope_limit": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "scenario_id",
+          "model_id",
+          "title",
+          "duration_minutes",
+          "initial_record",
+          "assessor_injects",
+          "authority_matrix",
+          "expected_end_state",
+          "expected_behavior",
+          "required_artifact_types",
+          "competency_ids",
+          "fixture_ids",
+          "scope_limit"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "fixtures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "fixture_id": {
+            "type": "string"
+          },
+          "scenario_id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "origin": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "fixture_id",
+          "scenario_id",
+          "kind",
+          "text",
+          "origin"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "requirement_id": {
+            "type": "string"
+          },
+          "scheme_id": {
+            "type": "string"
+          },
+          "edition": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "official_clause": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "theme": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "unverified",
+              "verified"
+            ]
+          },
+          "applicability": {
+            "enum": [
+              "pending",
+              "applicable",
+              "not_applicable"
+            ]
+          },
+          "source_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "requirement_id",
+          "scheme_id",
+          "edition",
+          "official_clause",
+          "theme",
+          "status",
+          "applicability",
+          "source_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "portability": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "entry_id": {
+            "type": "string"
+          },
+          "organization_or_pathway": {
+            "type": "string"
+          },
+          "geography": {
+            "type": "string"
+          },
+          "function": {
+            "type": "string"
+          },
+          "portability_priority": {
+            "type": "string"
+          },
+          "benchmark_priority": {
+            "type": "string"
+          },
+          "limitation": {
+            "type": "string"
+          },
+          "source_id": {
+            "type": "string"
+          },
+          "recognition_status": {
+            "type": "string"
+          },
+          "commitment": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "entry_id",
+          "organization_or_pathway",
+          "geography",
+          "function",
+          "portability_priority",
+          "benchmark_priority",
+          "limitation",
+          "source_id",
+          "recognition_status",
+          "commitment"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "control_due_diligence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "axis": {
+            "type": "string"
+          },
+          "organization_id": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "evidence_required": {
+            "type": "string"
+          },
+          "reviewer": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "axis",
+          "organization_id",
+          "status",
+          "evidence_required",
+          "reviewer"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "learners": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "learner_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "provider_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cohort_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "origin": {
+            "enum": [
+              "actual",
+              "synthetic"
+            ]
+          },
+          "consent_or_basis_ref": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "learner_id",
+          "provider_id",
+          "cohort_id",
+          "origin",
+          "consent_or_basis_ref"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "assessors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "assessor_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "qualification_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "approved": {
+            "type": "boolean"
+          },
+          "instruction_related": {
+            "type": "boolean"
+          },
+          "conflict_resolved": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "assessor_id",
+          "qualification_ref",
+          "approved",
+          "instruction_related",
+          "conflict_resolved"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "artifact_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "learner_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "program_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scenario_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "enum": [
+              "learner_output",
+              "assessment",
+              "handoff"
+            ]
+          },
+          "origin": {
+            "enum": [
+              "actual",
+              "synthetic"
+            ]
+          },
+          "content": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "captured_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "storage_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "supersedes": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "collection_basis_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "retention_policy_ref": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "artifact_id",
+          "learner_id",
+          "program_id",
+          "scenario_id",
+          "type",
+          "origin",
+          "content",
+          "sha256",
+          "captured_at",
+          "storage_ref",
+          "version",
+          "supersedes",
+          "collection_basis_ref",
+          "retention_policy_ref"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "assessments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "assessment_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "learner_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "model_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scenario_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "assessor_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 2,
+            "uniqueItems": true
+          },
+          "ratings": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "competency_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "assessor_a_score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 3
+                },
+                "assessor_b_score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 3
+                },
+                "consensus_score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 3
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "uniqueItems": true
+                },
+                "rationale": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "competency_id",
+                "assessor_a_score",
+                "assessor_b_score",
+                "consensus_score",
+                "evidence_ids",
+                "rationale"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "critical_failure": {
+            "type": "boolean"
+          },
+          "evidence_complete": {
+            "type": "boolean"
+          },
+          "reconciled": {
+            "type": "boolean"
+          },
+          "outcome": {
+            "enum": [
+              "incomplete",
+              "remediation_required",
+              "demonstrated_in_simulation"
+            ]
+          },
+          "previous_attempt_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "assessment_id",
+          "learner_id",
+          "model_id",
+          "scenario_ids",
+          "assessor_ids",
+          "ratings",
+          "critical_failure",
+          "evidence_complete",
+          "reconciled",
+          "outcome",
+          "previous_attempt_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "mappings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "mapping_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "requirement_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "artifact_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "status": {
+            "enum": [
+              "suggested",
+              "accepted",
+              "rejected"
+            ]
+          },
+          "reviewer_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "mapping_id",
+          "requirement_id",
+          "artifact_ids",
+          "status",
+          "reviewer_ref",
+          "rationale"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "packets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "packet_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "learner_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "assessment_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "program_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "purpose": {
+            "enum": [
+              "synthetic_test",
+              "actual_submission"
+            ]
+          },
+          "scheme_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "edition": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "requirement_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "mapping_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "artifact_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "status": {
+            "enum": [
+              "draft",
+              "approved_for_submission",
+              "submitted",
+              "decision_received"
+            ]
+          },
+          "signatory_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "manifest_sha256": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "submission_receipt_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "external_decision_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "packet_id",
+          "learner_id",
+          "assessment_id",
+          "program_id",
+          "purpose",
+          "scheme_id",
+          "edition",
+          "requirement_ids",
+          "mapping_ids",
+          "artifact_ids",
+          "status",
+          "signatory_ref",
+          "manifest_sha256",
+          "submission_receipt_ref",
+          "external_decision_ref"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "credential_decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "decision_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "learner_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "assessment_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "packet_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "provider_completion",
+              "independent_credential"
+            ]
+          },
+          "issuer_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "issuer_verification_status": {
+            "enum": [
+              "unconfirmed",
+              "verified"
+            ]
+          },
+          "credential_title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "jurisdiction": {
+            "type": "string",
+            "minLength": 1
+          },
+          "decision": {
+            "enum": [
+              "pending",
+              "issued",
+              "declined"
+            ]
+          },
+          "evidence_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "origin": {
+            "enum": [
+              "actual",
+              "synthetic"
+            ]
+          }
+        },
+        "required": [
+          "decision_id",
+          "learner_id",
+          "assessment_id",
+          "packet_id",
+          "kind",
+          "issuer_id",
+          "issuer_verification_status",
+          "credential_title",
+          "scope",
+          "jurisdiction",
+          "decision",
+          "evidence_ref",
+          "origin"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "authorizations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "authorization_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "learner_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "employer_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "jurisdiction": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "not_granted",
+              "granted"
+            ]
+          },
+          "evidence_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "origin": {
+            "enum": [
+              "actual",
+              "synthetic"
+            ]
+          }
+        },
+        "required": [
+          "authorization_id",
+          "learner_id",
+          "employer_id",
+          "scope",
+          "jurisdiction",
+          "status",
+          "evidence_ref",
+          "origin"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "placements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "placement_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "learner_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "employer_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "proposed",
+              "started",
+              "retained"
+            ]
+          },
+          "fte": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 1
+          },
+          "evidence_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "origin": {
+            "enum": [
+              "actual",
+              "synthetic"
+            ]
+          }
+        },
+        "required": [
+          "placement_id",
+          "learner_id",
+          "employer_id",
+          "status",
+          "fte",
+          "evidence_ref",
+          "origin"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "audit_events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "event_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "entity_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1
+          },
+          "actor_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "evidence_ref": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "event_id",
+          "entity_ref",
+          "action",
+          "actor_ref",
+          "at",
+          "evidence_ref"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "metadata",
+    "cohort_inputs",
+    "sources",
+    "organizations",
+    "roles",
+    "models",
+    "competencies",
+    "pilots",
+    "scenarios",
+    "fixtures",
+    "requirements",
+    "portability",
+    "control_due_diligence",
+    "learners",
+    "assessors",
+    "artifacts",
+    "assessments",
+    "mappings",
+    "packets",
+    "credential_decisions",
+    "authorizations",
+    "placements",
+    "audit_events"
+  ],
+  "additionalProperties": false
+}
